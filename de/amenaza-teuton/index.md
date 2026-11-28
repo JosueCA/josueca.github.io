@@ -301,7 +301,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Kriegselefant" loading="lazy"><span>Kriegselefant</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | Freiheit, Rundumschlag |
 
 ### Kriegselefant {#war-elephant}
-- Fernkampfeinheiten verursachen x1,25 Schaden gegen Kriegselefanten
+- Verursacht x1,5 Schaden gegen den Wikingerfürsten
 
 ---
 

@@ -297,10 +297,10 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/rpraetorian.png" class="icono" alt="Pretoriano" loading="lazy"><span>Pretoriano</span></span> | 475 | 27–47 | pierce | 7 | 7 | 80 | — | ataque continuo, golpe letal |
 | <span class="unidad"><img src="/capturas/iconos/rpriest.png" class="icono" alt="Sacerdote" loading="lazy"><span>Sacerdote</span></span> | 120 | — | — | — | — | 60 | 200 | — |
 | <span class="unidad"><img src="/capturas/iconos/rliberatus.png" class="icono" alt="Liberati" loading="lazy"><span>Liberati</span></span> | 300 | 30–30 | slash | 0 | 0 | 120 | — | berserker |
-| <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante de guerra" loading="lazy"><span>Elefante de guerra</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | libertad, daño conjunto |
+| <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante de guerra" loading="lazy"><span>Elefante de guerra</span></span> | 2000 | 30–50 | slash | 20 | 20 | 60 | — | libertad, daño conjunto |
 
 ### Elefante de guerra
-- Las unidades a distancia infligen x1.25 contra Elefantes de guerra
+- Inflige x1.5 de daño contra Jefe Normando
 
 ---
 

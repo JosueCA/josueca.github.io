@@ -301,7 +301,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="War Elephant" loading="lazy"><span>War Elephant</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | freedom, trample damage |
 
 ### War Elephant {#war-elephant}
-- Ranged units deal x1.25 against War Elephants
+- Deals x1.5 damage against Viking Lord
 
 ---
 

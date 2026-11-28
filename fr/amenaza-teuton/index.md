@@ -301,7 +301,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Éléphant de guerre" loading="lazy"><span>Éléphant de guerre</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | liberté, dégâts d'écrasement |
 
 ### Éléphant de guerre {#war-elephant}
-- Les unités à distance infligent x1,25 contre les Éléphants de guerre
+- Inflige x1,5 de dégâts contre le Seigneur viking
 
 ---
 

@@ -301,7 +301,7 @@ directmusic
 | <span class="unidad"><img src="/capturas/iconos/cwarelephant.png" class="icono" alt="Elefante da guerra" loading="lazy"><span>Elefante da guerra</span></span> | 2000 | 30–40 | slash | 10 | 10 | 60 | — | libertà, danno di violazione |
 
 ### Elefante da guerra {#war-elephant}
-- Le unità a distanza infliggono x1,25 contro gli Elefanti da guerra
+- Infligge x1,5 di danno contro il Lord Vichingo
 
 ---
 
