@@ -79,6 +79,11 @@ Questa MOD non è compatibile al 100 % con le avventure. Per goderti l'esperienz
    - [Benedizioni della dea](#mj-blessings)
    - [Ondate](#mj-waves)
    - [Area di gioco](#mj-area)
+1. [Remaster v1.0.0](#sec11)
+   - [Prestazioni](#rm-performance)
+   - [Giocabilità](#rm-gameplay)
+   - [Majesty](#rm-majesty)
+   - [Correzioni](#rm-fixes)
 
 ---
 
@@ -188,15 +193,24 @@ directmusic
 - Migliorata la stabilità del gioco
 - La barra della salute delle unità (tasto '~') è ora limitata agli eroi, e alle sole unità del giocatore
 
-<p align="center">
-    <img src="/capturas/captura_salud.png" style="width: 75%;  max-width: 768px;" alt="Barra della salute" loading="lazy">
-</p>
+<span id="galeria-captura-salud"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-salud"><img src="/capturas/thumbs/captura_salud.jpg" alt="Barra della salute" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-salud"><a href="#galeria-captura-salud" class="cerrar">&times;</a><img src="/capturas/captura_salud.png" alt="Barra della salute" loading="lazy"></div>
 
 - Nuovo tipo di partita 'Total war' (Eliminazione, ma con reclutamento moltiplicato per 5)
 - Nuovo widget di selezione rapida
-<p align="center">
-    <img src="/capturas/ui/widget-shorcut-zoomed.jpg" style="width: 75%;  max-height: 579px;" alt="Widget" loading="lazy">
-</p>
+
+<span id="galeria-widget-shorcut-zoomed"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-widget-shorcut-zoomed"><img src="/capturas/ui/thumbs/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-widget-shorcut-zoomed"><a href="#galeria-widget-shorcut-zoomed" class="cerrar">&times;</a><img src="/capturas/ui/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></div>
 
 ## 6. Mappe casuali {#sec5}
 - Rivista la generazione delle mappe casuali
@@ -348,16 +362,26 @@ directmusic
 - Modifiche alle statistiche di base degli eroi (più vita)
 - Più vita per livello
 - Riutilizzati gli asset degli eroi per generare più eroi casuali
-<p align="center">
-    <img src="/capturas/captura_heroes_1.png" style="width: 75%; max-width: 768px;" alt="Eroi casuali" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroes-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroes-1"><img src="/capturas/thumbs/captura_heroes_1.jpg" alt="Eroi casuali" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroes-1"><a href="#galeria-captura-heroes-1" class="cerrar">&times;</a><img src="/capturas/captura_heroes_1.png" alt="Eroi casuali" loading="lazy"></div>
 
 - Gli eroi possono ordinare ai druidi/sacerdoti assegnati di lanciare i loro incantesimi
 - Gli eroi possono ordinare alle proprie unità di costruire una catapulta
 - NOTA: dare un nuovo ordine all'eroe annulla il precedente ordine di catapulta/incantesimo
-<p align="center">
-    <img src="/capturas/captura_heroe_hechizos.png" style="width: 75%; max-width: 768px;" alt="Eroi che lanciano incantesimi" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroe-hechizos"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroe-hechizos"><img src="/capturas/thumbs/captura_heroe_hechizos.jpg" alt="Eroi che lanciano incantesimi" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroe-hechizos"><a href="#galeria-captura-heroe-hechizos" class="cerrar">&times;</a><img src="/capturas/captura_heroe_hechizos.png" alt="Eroi che lanciano incantesimi" loading="lazy"></div>
 
 - Modificato il reclutamento casuale degli eroi: ora è sequenziale con avvio casuale, per massimizzare la varietà degli asset/sprite degli eroi in una partita.
 
@@ -380,9 +404,14 @@ directmusic
 - Migliorato l'uso delle rovine
 - Migliorato il sistema di raccolta e uso degli oggetti
 - Reimplementato il commercio di viveri con gli avamposti gallici
-<p align="center">
-    <img src="/capturas/captura_ia_items_1.png" style="width: 75%;  max-width: 768px;" alt="Sistema di oggetti" loading="lazy">
-</p>
+
+<span id="galeria-captura-ia-items-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-ia-items-1"><img src="/capturas/thumbs/captura_ia_items_1.jpg" alt="Sistema di oggetti" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-ia-items-1"><a href="#galeria-captura-ia-items-1" class="cerrar">&times;</a><img src="/capturas/captura_ia_items_1.png" alt="Sistema di oggetti" loading="lazy"></div>
 
 ### Roccaforte {#stronghold}
 - Corrette le animazioni dei contadini nelle roccaforti romane e aggiunti gli edifici mancanti
@@ -390,9 +419,14 @@ directmusic
 - Regolati i parametri di attacco di torri e porte. Anche le porte ora scagliano frecce.
 - Aggiunta una notifica al termine della ricerca di una tecnologia
 - Dal foro si possono lanciare gli incantesimi degli altari (l'altare viene scelto a caso)
-<p align="center">
-    <img src="/capturas/Captura_foro.png" style="width: 75%;  max-width: 768px;" alt="Incantesimi dal foro" loading="lazy">
-</p>
+
+<span id="galeria-captura-foro"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-foro"><img src="/capturas/thumbs/Captura_foro.jpg" alt="Incantesimi dal foro" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-foro"><a href="#galeria-captura-foro" class="cerrar">&times;</a><img src="/capturas/Captura_foro.png" alt="Incantesimi dal foro" loading="lazy"></div>
 
 ### Taverna romana {#tavern}
 - Nuova tecnologia 'Campionati'
@@ -400,16 +434,26 @@ directmusic
 
 ### Rimosso l'‘addestramento’ delle unità {#training}
 - Le unità della caserma vengono create già al livello di 'addestramento' ricercato
-<p align="center">
-    <img src="/capturas/captura_cuartel_1.png" style="width: 75%;  max-width: 768px;" alt="Addestramento" loading="lazy">
-</p>
+
+<span id="galeria-captura-cuartel-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-cuartel-1"><img src="/capturas/thumbs/captura_cuartel_1.jpg" alt="Addestramento" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-cuartel-1"><a href="#galeria-captura-cuartel-1" class="cerrar">&times;</a><img src="/capturas/captura_cuartel_1.png" alt="Addestramento" loading="lazy"></div>
 
 ### Formazioni {#formations}
 - Ridotto il 'raggio' delle unità in formazione. Le unità in formazione stanno più vicine tra loro.
 - Riviste le strutture delle formazioni
-<p align="center">
-    <img src="/capturas/Captura_formaciones.png" style="width: 75%;  max-width: 768px;" alt="Formazioni" loading="lazy">
-</p>
+
+<span id="galeria-captura-formaciones"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-formaciones"><img src="/capturas/thumbs/Captura_formaciones.jpg" alt="Formazioni" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-formaciones"><a href="#galeria-captura-formaciones" class="cerrar">&times;</a><img src="/capturas/Captura_formaciones.png" alt="Formazioni" loading="lazy"></div>
 
 ### Druidi e magia {#magic}
 - Ridotto il danno degli incantesimi
@@ -417,16 +461,26 @@ directmusic
 - Ritocchi al sistema di reclutamento dei druidi
 - L'IA usa gli altari nelle partite casuali
 - L'IA usa gli incantesimi in combattimento (Spirito vampiro, Nube velenosa)
-<p align="center">
-    <img src="/capturas/Captura6_ia_nube.png" style="width: 75%;  max-width: 768px;" alt="Incantesimi dell'IA" loading="lazy">
-</p>
+
+<span id="galeria-captura6-ia-nube"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura6-ia-nube"><img src="/capturas/thumbs/Captura6_ia_nube.jpg" alt="Incantesimi dell'IA" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura6-ia-nube"><a href="#galeria-captura6-ia-nube" class="cerrar">&times;</a><img src="/capturas/Captura6_ia_nube.png" alt="Incantesimi dell'IA" loading="lazy"></div>
 
 ### Teutoni {#teutons}
 - Migliorata l'IA degli eserciti teutoni
 - I Teutoni possono conquistare le roccaforti dei giocatori
-<p align="center">
-    <img src="/capturas/Captura4.png" style="width: 75%;  max-width: 768px;" alt="La Minaccia Teutone" loading="lazy">
-</p>
+
+<span id="galeria-captura4"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura4"><img src="/capturas/thumbs/Captura4.jpg" alt="La Minaccia Teutone" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura4"><a href="#galeria-captura4" class="cerrar">&times;</a><img src="/capturas/Captura4.png" alt="La Minaccia Teutone" loading="lazy"></div>
 
 ### Catapulte {#catapults}
 - Ridotto il limite di unità da 10 a 5
@@ -438,12 +492,16 @@ directmusic
 
 ### Avamposti {#outposts}
 - Aggiunti difensori iniziali agli avamposti
-<p align="center">
-    <img src="/capturas/captura_fortines_1.png" style="width: 75%;  max-width: 768px;" alt="Avamposti gallici" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_fortines_2.png" style="width: 75%;  max-width: 768px;" alt="Difensori dell'avamposto" loading="lazy">
-</p>
+
+<span id="galeria-captura-fortines-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-fortines-1"><img src="/capturas/thumbs/captura_fortines_1.jpg" alt="Avamposti gallici" loading="lazy"></a>
+  <a href="#img-captura-fortines-2"><img src="/capturas/thumbs/captura_fortines_2.jpg" alt="Difensori dell'avamposto" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-fortines-1"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_1.png" alt="Avamposti gallici" loading="lazy"></div>
+<div class="lightbox" id="img-captura-fortines-2"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_2.png" alt="Difensori dell'avamposto" loading="lazy"></div>
 
 ### Animali {#animals}
 - Corretto il bug per cui i cervi restavano bloccati ai bordi della mappa
@@ -462,12 +520,16 @@ directmusic
 ## 9. Correzioni al bioma invernale {#sec8}
 - Sostituite le immagini delle minimappe con quelle estive
 - Ridotta l'esposizione (luminosità) delle texture del terreno invernale
-<p align="center">
-    <img src="/capturas/captura_mapa_invierno_1.png" style="width: 75%;  max-width: 768px;" alt="Mappa invernale" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_decorados_inv_1.png" style="width: 75%;  max-width: 768px;" alt="Scenari invernali" loading="lazy">
-</p>
+
+<span id="galeria-captura-mapa-invierno-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-mapa-invierno-1"><img src="/capturas/thumbs/captura_mapa_invierno_1.jpg" alt="Mappa invernale" loading="lazy"></a>
+  <a href="#img-captura-decorados-inv-1"><img src="/capturas/thumbs/captura_decorados_inv_1.jpg" alt="Scenari invernali" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-mapa-invierno-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_mapa_invierno_1.png" alt="Mappa invernale" loading="lazy"></div>
+<div class="lightbox" id="img-captura-decorados-inv-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_decorados_inv_1.png" alt="Scenari invernali" loading="lazy"></div>
 
 ## 10. Colori dei giocatori {#sec9}
 
@@ -587,4 +649,103 @@ Gli attaccanti sono di livello 1 la prima settimana e guadagnano 3 livelli per o
 ### Area di gioco {#mj-area}
 Come nella mappa *Defenders*, **le tue unità muoiono se escono dall'anello di pietre**.
 
-## E molti altri cambiamenti non documentati... {#more}
+## 12. Remaster v1.0.0 {#sec11}
+
+### Renderer avanzato {#rm-renderer}
+- Renderer avanzato che sostituisce GDI. Configurabile in *Opzioni → Grafica → Renderer*
+- GDI attivabile dalle opzioni (disattiva i nuovi effetti)
+
+### Scalatura e shader {#rm-scaling}
+
+| Chiave | Descrizione |
+|---|---|
+| `Scaling` | Il monitor mantiene la sua risoluzione e il gioco viene allungato a schermo intero. Filtri: **Pixels**, **Sharp**, **Soft**, **xBR** e **Lanczos + CAS** |
+| `Brightness`, `Contrast`, `Gamma`, `Saturation`, `Sharpness` | Luminosità, contrasto, gamma, saturazione e nitidezza. Richiedono il Renderer avanzato |
+
+<span id="galeria-options"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-options"><img src="/capturas/amenaza-teuton/remaster/thumbs/options.jpg" alt="Opzioni" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-options"><a href="#galeria-options" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/options.jpg" alt="Opzioni" loading="lazy"></div>
+
+### Sprite e terreno rimasterizzati {#rm-sprites}
+- Sprite e texture del terreno rielaborati con ESRGAN.
+- Sprite invernali modificati per ridurne la luminosità
+
+<span id="galeria-spritehd"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-spritehd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritehd.jpg" alt="Sprite HD" loading="lazy"></a>
+  <a href="#img-spritesd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritesd.jpg" alt="Sprite originali" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-spritehd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritehd.jpg" alt="Sprite HD" loading="lazy"></div>
+<div class="lightbox" id="img-spritesd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritesd.jpg" alt="Sprite originali" loading="lazy"></div>
+
+### Ciclo giorno/notte {#rm-daynight}
+- Ciclo giorno/notte, attivabile per ogni scenario e controllabile manualmente dagli script .VS
+- Effetto solo visivo, non influisce sul gameplay.
+
+<span id="galeria-night"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-night"><img src="/capturas/amenaza-teuton/remaster/thumbs/night.jpg" alt="Notte" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-night"><a href="#galeria-night" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/night.jpg" alt="Notte" loading="lazy"></div>
+
+### Pioggia e neve {#rm-weather}
+- Effetti di pioggia e neve, attivabili per ogni scenario e controllabili manualmente dagli script .VS
+- Effetto solo visivo, non influisce sul gameplay
+
+<span id="galeria-winter"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-winter"><img src="/capturas/amenaza-teuton/remaster/thumbs/winter.jpg" alt="Inverno" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Inverno" loading="lazy"></div>
+
+### Raffiche di frecce delle navi {#rm-ships}
+- Le navi scagliano raffiche di frecce. Solo visivo, non influisce sul danno
+
+<span id="galeria-ships"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-ships"><img src="/capturas/amenaza-teuton/remaster/thumbs/ships.jpg" alt="Navi" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-ships"><a href="#galeria-ships" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/ships.jpg" alt="Navi" loading="lazy"></div>
+
+### Contatore FPS {#rm-fps}
+- Solo con il Renderer avanzato. Mostra gli FPS, il frame più lungo, la RAM e la CPU
+
+<span id="galeria-monitor"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-monitor"><img src="/capturas/amenaza-teuton/remaster/thumbs/monitor.jpg" alt="Monitor" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-monitor"><a href="#galeria-monitor" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/monitor.jpg" alt="Monitor" loading="lazy"></div>
+
+### Caratteri {#rm-fonts}
+- Nuovi caratteri per i testi
+
+### Prestazioni {#rm-performance}
+- 17 ottimizzazioni del motore di gioco, dal ciclo principale del gioco a funzioni specifiche
+
+### Giocabilità {#rm-gameplay}
+- Le unità che non riescono a raggiungere il loro bersaglio ne cercano un altro dopo 2 secondi (prima 15 secondi)
+- La selezione tramite riquadro non seleziona i muli se la selezione include un altro tipo di unità
+
+### Majesty {#rm-majesty}
+- Ciclo giorno/notte ed effetti di pioggia/neve controllati dagli script .VS
+
+### Correzioni {#rm-fixes}
+- Corretta l'abilità `danno diffuso/spread damage` degli Arcieri e Frombolieri iberi
+- Corretta la popolazione predefinita nell'interfaccia della schermaglia
+- Corretti gli sprite di morte disegnati sopra altri sprite
+- Corretto il crash passando a una risoluzione non supportata durante la partita
+- Corrette le torri di Majesty piazzate dalla modalità «Auto» dello strumento mura dell'editor

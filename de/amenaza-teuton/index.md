@@ -79,6 +79,11 @@ Dieser MOD ist nicht zu 100 % mit den Abenteuern kompatibel. Für das Originaler
    - [Segen der Göttin](#mj-blessings)
    - [Wellen](#mj-waves)
    - [Spielbereich](#mj-area)
+1. [Remaster v1.0.0](#sec11)
+   - [Leistung](#rm-performance)
+   - [Spielmechanik](#rm-gameplay)
+   - [Majesty](#rm-majesty)
+   - [Korrekturen](#rm-fixes)
 
 ---
 
@@ -188,15 +193,24 @@ directmusic
 - Stabilität des Spiels verbessert
 - Die Lebensleiste der Einheiten (Taste '~') ist jetzt auf Helden beschränkt, und nur für die eigenen Einheiten
 
-<p align="center">
-    <img src="/capturas/captura_salud.png" style="width: 75%;  max-width: 768px;" alt="Lebensleiste" loading="lazy">
-</p>
+<span id="galeria-captura-salud"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-salud"><img src="/capturas/thumbs/captura_salud.jpg" alt="Lebensleiste" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-salud"><a href="#galeria-captura-salud" class="cerrar">&times;</a><img src="/capturas/captura_salud.png" alt="Lebensleiste" loading="lazy"></div>
 
 - Neuer Spielmodus 'Total war' (Vernichtung, aber mit fünffacher Rekrutierung)
 - Neues Schnellauswahl-Widget
-<p align="center">
-    <img src="/capturas/ui/widget-shorcut-zoomed.jpg" style="width: 75%;  max-height: 579px;" alt="Widget" loading="lazy">
-</p>
+
+<span id="galeria-widget-shorcut-zoomed"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-widget-shorcut-zoomed"><img src="/capturas/ui/thumbs/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-widget-shorcut-zoomed"><a href="#galeria-widget-shorcut-zoomed" class="cerrar">&times;</a><img src="/capturas/ui/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></div>
 
 ## 6. Zufallskarten {#sec5}
 - Überarbeitete Erzeugung von Zufallskarten
@@ -348,16 +362,26 @@ directmusic
 - Änderungen an den Grundwerten der Helden (mehr Leben)
 - Mehr Leben pro Stufe
 - Helden-Assets wiederverwendet, um mehr zufällige Helden zu erzeugen
-<p align="center">
-    <img src="/capturas/captura_heroes_1.png" style="width: 75%; max-width: 768px;" alt="Zufällige Helden" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroes-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroes-1"><img src="/capturas/thumbs/captura_heroes_1.jpg" alt="Zufällige Helden" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroes-1"><a href="#galeria-captura-heroes-1" class="cerrar">&times;</a><img src="/capturas/captura_heroes_1.png" alt="Zufällige Helden" loading="lazy"></div>
 
 - Helden können ihren zugewiesenen Druiden/Priestern befehlen, ihre Zauber zu wirken
 - Helden können ihren Einheiten befehlen, eine Katapult zu bauen
 - HINWEIS: Ein neuer Befehl an den Helden bricht den vorherigen Katapult-/Zauberbefehl ab
-<p align="center">
-    <img src="/capturas/captura_heroe_hechizos.png" style="width: 75%; max-width: 768px;" alt="Helden wirken Zauber" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroe-hechizos"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroe-hechizos"><img src="/capturas/thumbs/captura_heroe_hechizos.jpg" alt="Helden wirken Zauber" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroe-hechizos"><a href="#galeria-captura-heroe-hechizos" class="cerrar">&times;</a><img src="/capturas/captura_heroe_hechizos.png" alt="Helden wirken Zauber" loading="lazy"></div>
 
 - Die zufällige Rekrutierung der Helden wurde geändert: Sie ist nun sequenziell mit zufälligem Startpunkt, um die Vielfalt der Helden-Assets/Sprites in einer Partie zu maximieren.
 
@@ -380,9 +404,14 @@ directmusic
 - Verbesserte Nutzung der Ruinen
 - Verbessertes System zum Aufsammeln und Verwenden von Gegenständen
 - Nahrungshandel mit den gallischen Vorposten neu umgesetzt
-<p align="center">
-    <img src="/capturas/captura_ia_items_1.png" style="width: 75%;  max-width: 768px;" alt="Gegenstandssystem" loading="lazy">
-</p>
+
+<span id="galeria-captura-ia-items-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-ia-items-1"><img src="/capturas/thumbs/captura_ia_items_1.jpg" alt="Gegenstandssystem" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-ia-items-1"><a href="#galeria-captura-ia-items-1" class="cerrar">&times;</a><img src="/capturas/captura_ia_items_1.png" alt="Gegenstandssystem" loading="lazy"></div>
 
 ### Festung {#stronghold}
 - Bauernanimationen in den römischen Festungen korrigiert und die fehlenden Gebäude ergänzt
@@ -390,9 +419,14 @@ directmusic
 - Angriffswerte von Türmen und Toren angepasst. Tore schießen jetzt ebenfalls Pfeile.
 - Benachrichtigung hinzugefügt, wenn eine Technologie fertig erforscht ist
 - Vom Forum aus lassen sich die Zauber der Altäre wirken (der Altar wird zufällig gewählt)
-<p align="center">
-    <img src="/capturas/Captura_foro.png" style="width: 75%;  max-width: 768px;" alt="Zauber aus dem Forum" loading="lazy">
-</p>
+
+<span id="galeria-captura-foro"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-foro"><img src="/capturas/thumbs/Captura_foro.jpg" alt="Zauber aus dem Forum" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-foro"><a href="#galeria-captura-foro" class="cerrar">&times;</a><img src="/capturas/Captura_foro.png" alt="Zauber aus dem Forum" loading="lazy"></div>
 
 ### Römische Taverne {#tavern}
 - Neue Technologie 'Meisterschaften'
@@ -400,16 +434,26 @@ directmusic
 
 ### 'Ausbildung' der Einheiten entfernt {#training}
 - Einheiten aus der Kaserne werden bereits mit der erforschten 'Ausbildungsstufe' erzeugt
-<p align="center">
-    <img src="/capturas/captura_cuartel_1.png" style="width: 75%;  max-width: 768px;" alt="Ausbildung" loading="lazy">
-</p>
+
+<span id="galeria-captura-cuartel-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-cuartel-1"><img src="/capturas/thumbs/captura_cuartel_1.jpg" alt="Ausbildung" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-cuartel-1"><a href="#galeria-captura-cuartel-1" class="cerrar">&times;</a><img src="/capturas/captura_cuartel_1.png" alt="Ausbildung" loading="lazy"></div>
 
 ### Formationen {#formations}
 - 'Radius' der Einheiten in Formation verringert. Einheiten in Formation stehen enger beieinander.
 - Aufbau der Formationen überarbeitet
-<p align="center">
-    <img src="/capturas/Captura_formaciones.png" style="width: 75%;  max-width: 768px;" alt="Formationen" loading="lazy">
-</p>
+
+<span id="galeria-captura-formaciones"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-formaciones"><img src="/capturas/thumbs/Captura_formaciones.jpg" alt="Formationen" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-formaciones"><a href="#galeria-captura-formaciones" class="cerrar">&times;</a><img src="/capturas/Captura_formaciones.png" alt="Formationen" loading="lazy"></div>
 
 ### Druiden und Magie {#magic}
 - Zauberschaden verringert
@@ -417,16 +461,26 @@ directmusic
 - Anpassungen am Rekrutierungssystem der Druiden
 - Die KI nutzt die Altäre in Zufallspartien
 - Die KI setzt im Kampf Zauber ein (Vampirgeist, Giftwolke)
-<p align="center">
-    <img src="/capturas/Captura6_ia_nube.png" style="width: 75%;  max-width: 768px;" alt="Zauber der KI" loading="lazy">
-</p>
+
+<span id="galeria-captura6-ia-nube"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura6-ia-nube"><img src="/capturas/thumbs/Captura6_ia_nube.jpg" alt="Zauber der KI" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura6-ia-nube"><a href="#galeria-captura6-ia-nube" class="cerrar">&times;</a><img src="/capturas/Captura6_ia_nube.png" alt="Zauber der KI" loading="lazy"></div>
 
 ### Teutonen {#teutons}
 - KI der teutonischen Armeen verbessert
 - Teutonen können Festungen der Spieler erobern
-<p align="center">
-    <img src="/capturas/Captura4.png" style="width: 75%;  max-width: 768px;" alt="Die Teutonen-Bedrohung" loading="lazy">
-</p>
+
+<span id="galeria-captura4"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura4"><img src="/capturas/thumbs/Captura4.jpg" alt="Die Teutonen-Bedrohung" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura4"><a href="#galeria-captura4" class="cerrar">&times;</a><img src="/capturas/Captura4.png" alt="Die Teutonen-Bedrohung" loading="lazy"></div>
 
 ### Katapulte {#catapults}
 - Einheitenlimit von 10 auf 5 verringert
@@ -438,12 +492,16 @@ directmusic
 
 ### Vorposten {#outposts}
 - Startverteidiger zu den Vorposten hinzugefügt
-<p align="center">
-    <img src="/capturas/captura_fortines_1.png" style="width: 75%;  max-width: 768px;" alt="Gallische Vorposten" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_fortines_2.png" style="width: 75%;  max-width: 768px;" alt="Verteidiger des Vorpostens" loading="lazy">
-</p>
+
+<span id="galeria-captura-fortines-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-fortines-1"><img src="/capturas/thumbs/captura_fortines_1.jpg" alt="Gallische Vorposten" loading="lazy"></a>
+  <a href="#img-captura-fortines-2"><img src="/capturas/thumbs/captura_fortines_2.jpg" alt="Verteidiger des Vorpostens" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-fortines-1"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_1.png" alt="Gallische Vorposten" loading="lazy"></div>
+<div class="lightbox" id="img-captura-fortines-2"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_2.png" alt="Verteidiger des Vorpostens" loading="lazy"></div>
 
 ### Tiere {#animals}
 - Fehler behoben, bei dem Hirsche an den Kartenrändern hängen blieben
@@ -462,12 +520,16 @@ directmusic
 ## 9. Korrekturen am Winter-Biom {#sec8}
 - Minimap-Bilder durch die Sommerversionen ersetzt
 - Belichtung (Helligkeit) der Winter-Geländetexturen verringert
-<p align="center">
-    <img src="/capturas/captura_mapa_invierno_1.png" style="width: 75%;  max-width: 768px;" alt="Winterkarte" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_decorados_inv_1.png" style="width: 75%;  max-width: 768px;" alt="Winterlandschaft" loading="lazy">
-</p>
+
+<span id="galeria-captura-mapa-invierno-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-mapa-invierno-1"><img src="/capturas/thumbs/captura_mapa_invierno_1.jpg" alt="Winterkarte" loading="lazy"></a>
+  <a href="#img-captura-decorados-inv-1"><img src="/capturas/thumbs/captura_decorados_inv_1.jpg" alt="Winterlandschaft" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-mapa-invierno-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_mapa_invierno_1.png" alt="Winterkarte" loading="lazy"></div>
+<div class="lightbox" id="img-captura-decorados-inv-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_decorados_inv_1.png" alt="Winterlandschaft" loading="lazy"></div>
 
 ## 10. Spielerfarben {#sec9}
 
@@ -587,4 +649,103 @@ Die Angreifer haben in der ersten Woche Stufe 1 und gewinnen 3 Stufen pro vollen
 ### Spielbereich {#mj-area}
 Wie auf der Karte *Defenders* **sterben Eure Einheiten, wenn sie den Steinring verlassen**.
 
-## Und viele weitere undokumentierte Änderungen... {#more}
+## 12. Remaster v1.0.0 {#sec11}
+
+### Erweiterter Renderer {#rm-renderer}
+- Erweiterter Renderer, der GDI ersetzt. Einstellbar unter *Optionen → Grafik → Renderer*
+- GDI kann in den Optionen aktiviert werden (deaktiviert die neuen Effekte)
+
+### Skalierung und Shader {#rm-scaling}
+
+| Schlüssel | Beschreibung |
+|---|---|
+| `Scaling` | Der Monitor behält seine Auflösung und das Spiel wird auf Vollbild gestreckt. Filter: **Pixels**, **Sharp**, **Soft**, **xBR** und **Lanczos + CAS** |
+| `Brightness`, `Contrast`, `Gamma`, `Saturation`, `Sharpness` | Helligkeit, Kontrast, Gamma, Sättigung und Schärfe. Erfordern den erweiterten Renderer |
+
+<span id="galeria-options"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-options"><img src="/capturas/amenaza-teuton/remaster/thumbs/options.jpg" alt="Optionen" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-options"><a href="#galeria-options" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/options.jpg" alt="Optionen" loading="lazy"></div>
+
+### Remasterte Sprites und Gelände {#rm-sprites}
+- Sprites und Geländetexturen mit ESRGAN neu bearbeitet.
+- Winter-Sprites angepasst, um ihre Helligkeit zu verringern
+
+<span id="galeria-spritehd"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-spritehd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritehd.jpg" alt="HD-Sprites" loading="lazy"></a>
+  <a href="#img-spritesd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritesd.jpg" alt="Original-Sprites" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-spritehd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritehd.jpg" alt="HD-Sprites" loading="lazy"></div>
+<div class="lightbox" id="img-spritesd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritesd.jpg" alt="Original-Sprites" loading="lazy"></div>
+
+### Tag-Nacht-Zyklus {#rm-daynight}
+- Tag-Nacht-Zyklus, für jedes Szenario aktivierbar und manuell über .VS-Skripte steuerbar
+- Rein visueller Effekt, beeinflusst das Spielgeschehen nicht.
+
+<span id="galeria-night"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-night"><img src="/capturas/amenaza-teuton/remaster/thumbs/night.jpg" alt="Nacht" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-night"><a href="#galeria-night" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/night.jpg" alt="Nacht" loading="lazy"></div>
+
+### Regen und Schnee {#rm-weather}
+- Regen- und Schneeeffekte, für jedes Szenario aktivierbar und manuell über .VS-Skripte steuerbar
+- Rein visueller Effekt, beeinflusst das Spielgeschehen nicht
+
+<span id="galeria-winter"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-winter"><img src="/capturas/amenaza-teuton/remaster/thumbs/winter.jpg" alt="Winter" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Winter" loading="lazy"></div>
+
+### Pfeilsalven der Schiffe {#rm-ships}
+- Schiffe feuern Pfeilsalven ab. Rein visuell, beeinflusst den Schaden nicht
+
+<span id="galeria-ships"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-ships"><img src="/capturas/amenaza-teuton/remaster/thumbs/ships.jpg" alt="Schiffe" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-ships"><a href="#galeria-ships" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/ships.jpg" alt="Schiffe" loading="lazy"></div>
+
+### FPS-Anzeige {#rm-fps}
+- Nur mit dem erweiterten Renderer. Zeigt die FPS, den längsten Frame, RAM und CPU
+
+<span id="galeria-monitor"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-monitor"><img src="/capturas/amenaza-teuton/remaster/thumbs/monitor.jpg" alt="Monitor" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-monitor"><a href="#galeria-monitor" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/monitor.jpg" alt="Monitor" loading="lazy"></div>
+
+### Schriftarten {#rm-fonts}
+- Neue Schriftarten für Texte
+
+### Leistung {#rm-performance}
+- 17 Optimierungen der Spiel-Engine, von der Hauptschleife des Spiels bis zu einzelnen Funktionen
+
+### Spielmechanik {#rm-gameplay}
+- Einheiten, die ihr Ziel nicht erreichen können, suchen nach 2 Sekunden ein anderes (vorher 15 Sekunden)
+- Die Rahmenauswahl wählt keine Maultiere aus, wenn die Auswahl einen anderen Einheitentyp enthält
+
+### Majesty {#rm-majesty}
+- Tag-Nacht-Zyklus sowie Regen- und Schneeeffekte, gesteuert über .VS-Skripte
+
+### Korrekturen {#rm-fixes}
+- Fähigkeit `Angemessener Schaden/spread damage` der iberischen Bogenschützen und Schleuderer behoben
+- Standard-Bevölkerung in der Gefechtsoberfläche behoben
+- Fehler behoben, durch den Todes-Sprites über anderen Sprites gezeichnet wurden
+- Absturz beim Wechsel auf eine nicht unterstützte Auflösung während der Partie behoben
+- Fehler behoben, durch den Majesty-Türme im «Auto»-Modus des Mauerwerkzeugs im Editor platziert wurden

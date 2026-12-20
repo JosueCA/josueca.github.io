@@ -53,6 +53,19 @@ footer {
   transform: scale(1.06);
 }
 
+/* Galería de una sola imagen: centrada y a tamaño de miniatura */
+.galeria.unica {
+  grid-template-columns: minmax(0, 400px);
+  justify-content: center;
+  justify-items: center;
+}
+
+.galeria.unica a img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
 /* Lightbox solo con CSS (:target) */
 .lightbox {
   display: none;

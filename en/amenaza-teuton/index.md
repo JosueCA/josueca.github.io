@@ -79,6 +79,11 @@ This MOD is not 100% compatible with the adventures. To enjoy the original exper
    - [Blessings of the goddess](#mj-blessings)
    - [Waves](#mj-waves)
    - [Playable area](#mj-area)
+1. [Remaster v1.0.0](#sec11)
+   - [Performance](#rm-performance)
+   - [Gameplay](#rm-gameplay)
+   - [Majesty](#rm-majesty)
+   - [Fixes](#rm-fixes)
 
 ---
 
@@ -188,15 +193,24 @@ directmusic
 - Improved game stability
 - The unit health bar (toggled with the '~' key) is now limited to Heroes, and only for the player's own units
 
-<p align="center">
-    <img src="/capturas/captura_salud.png" style="width: 75%;  max-width: 768px;" alt="Health bar" loading="lazy">
-</p>
+<span id="galeria-captura-salud"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-salud"><img src="/capturas/thumbs/captura_salud.jpg" alt="Health bar" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-salud"><a href="#galeria-captura-salud" class="cerrar">&times;</a><img src="/capturas/captura_salud.png" alt="Health bar" loading="lazy"></div>
 
 - New game type 'Total war' (Elimination, but with recruitment multiplied by 5)
 - New quick selection widget
-<p align="center">
-    <img src="/capturas/ui/widget-shorcut-zoomed.jpg" style="width: 75%;  max-height: 579px;" alt="Widget" loading="lazy">
-</p>
+
+<span id="galeria-widget-shorcut-zoomed"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-widget-shorcut-zoomed"><img src="/capturas/ui/thumbs/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-widget-shorcut-zoomed"><a href="#galeria-widget-shorcut-zoomed" class="cerrar">&times;</a><img src="/capturas/ui/widget-shorcut-zoomed.jpg" alt="Widget" loading="lazy"></div>
 
 ## 6. Random maps {#sec5}
 - Reworked random map generation
@@ -348,16 +362,26 @@ directmusic
 - Changes to the base hero stats (more health)
 - More health per level
 - Reused hero assets to generate more random heroes
-<p align="center">
-    <img src="/capturas/captura_heroes_1.png" style="width: 75%; max-width: 768px;" alt="Random heroes" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroes-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroes-1"><img src="/capturas/thumbs/captura_heroes_1.jpg" alt="Random heroes" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroes-1"><a href="#galeria-captura-heroes-1" class="cerrar">&times;</a><img src="/capturas/captura_heroes_1.png" alt="Random heroes" loading="lazy"></div>
 
 - Heroes can order their assigned Druids/Priests to cast their spells
 - Heroes can order their units to build a catapult
 - NOTE: giving a new order from the hero cancels the previous catapult/spell order
-<p align="center">
-    <img src="/capturas/captura_heroe_hechizos.png" style="width: 75%; max-width: 768px;" alt="Heroes casting spells" loading="lazy">
-</p>
+
+<span id="galeria-captura-heroe-hechizos"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-heroe-hechizos"><img src="/capturas/thumbs/captura_heroe_hechizos.jpg" alt="Heroes casting spells" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-heroe-hechizos"><a href="#galeria-captura-heroe-hechizos" class="cerrar">&times;</a><img src="/capturas/captura_heroe_hechizos.png" alt="Heroes casting spells" loading="lazy"></div>
 
 - Changed random hero recruitment: it is now sequential with a random start, to maximise the variety of hero assets/sprites within a game.
 
@@ -380,9 +404,14 @@ directmusic
 - Improved use of the ruins
 - Improved item pickup and usage system
 - Reimplemented food trading with the Gaulish outposts
-<p align="center">
-    <img src="/capturas/captura_ia_items_1.png" style="width: 75%;  max-width: 768px;" alt="Item system" loading="lazy">
-</p>
+
+<span id="galeria-captura-ia-items-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-ia-items-1"><img src="/capturas/thumbs/captura_ia_items_1.jpg" alt="Item system" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-ia-items-1"><a href="#galeria-captura-ia-items-1" class="cerrar">&times;</a><img src="/capturas/captura_ia_items_1.png" alt="Item system" loading="lazy"></div>
 
 ### Stronghold {#stronghold}
 - Fixed peasant animations in the Roman strongholds, and added the missing buildings
@@ -390,9 +419,14 @@ directmusic
 - Tuned the attack parameters of towers and gates. Gates now also fire arrows.
 - Added a notification when a technology finishes researching
 - Altar spells can be cast from the forum (the altar is chosen at random)
-<p align="center">
-    <img src="/capturas/Captura_foro.png" style="width: 75%;  max-width: 768px;" alt="Spells from the forum" loading="lazy">
-</p>
+
+<span id="galeria-captura-foro"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-foro"><img src="/capturas/thumbs/Captura_foro.jpg" alt="Spells from the forum" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-foro"><a href="#galeria-captura-foro" class="cerrar">&times;</a><img src="/capturas/Captura_foro.png" alt="Spells from the forum" loading="lazy"></div>
 
 ### Roman Tavern {#tavern}
 - New 'Championships' technology
@@ -400,16 +434,26 @@ directmusic
 
 ### Unit 'training' removed {#training}
 - Barracks units are created at the 'training' level already researched
-<p align="center">
-    <img src="/capturas/captura_cuartel_1.png" style="width: 75%;  max-width: 768px;" alt="Training" loading="lazy">
-</p>
+
+<span id="galeria-captura-cuartel-1"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-cuartel-1"><img src="/capturas/thumbs/captura_cuartel_1.jpg" alt="Training" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-cuartel-1"><a href="#galeria-captura-cuartel-1" class="cerrar">&times;</a><img src="/capturas/captura_cuartel_1.png" alt="Training" loading="lazy"></div>
 
 ### Formations {#formations}
 - Reduced the 'radius' of units in formation. Units in formation stand closer together.
 - Reworked formation layouts
-<p align="center">
-    <img src="/capturas/Captura_formaciones.png" style="width: 75%;  max-width: 768px;" alt="Formations" loading="lazy">
-</p>
+
+<span id="galeria-captura-formaciones"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura-formaciones"><img src="/capturas/thumbs/Captura_formaciones.jpg" alt="Formations" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-formaciones"><a href="#galeria-captura-formaciones" class="cerrar">&times;</a><img src="/capturas/Captura_formaciones.png" alt="Formations" loading="lazy"></div>
 
 ### Druids and Magic {#magic}
 - Reduced spell damage
@@ -417,16 +461,26 @@ directmusic
 - Tweaks to the druid recruitment system
 - The AI uses the altars during random games
 - The AI uses spells in combat (Vampire Spirit, Poison Cloud)
-<p align="center">
-    <img src="/capturas/Captura6_ia_nube.png" style="width: 75%;  max-width: 768px;" alt="AI spells" loading="lazy">
-</p>
+
+<span id="galeria-captura6-ia-nube"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura6-ia-nube"><img src="/capturas/thumbs/Captura6_ia_nube.jpg" alt="AI spells" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura6-ia-nube"><a href="#galeria-captura6-ia-nube" class="cerrar">&times;</a><img src="/capturas/Captura6_ia_nube.png" alt="AI spells" loading="lazy"></div>
 
 ### Teutons {#teutons}
 - Improved AI of the Teuton armies
 - Teutons can capture player strongholds
-<p align="center">
-    <img src="/capturas/Captura4.png" style="width: 75%;  max-width: 768px;" alt="The Teuton Threat" loading="lazy">
-</p>
+
+<span id="galeria-captura4"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-captura4"><img src="/capturas/thumbs/Captura4.jpg" alt="The Teuton Threat" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura4"><a href="#galeria-captura4" class="cerrar">&times;</a><img src="/capturas/Captura4.png" alt="The Teuton Threat" loading="lazy"></div>
 
 ### Catapults {#catapults}
 - Reduced the unit limit from 10 to 5
@@ -438,12 +492,16 @@ directmusic
 
 ### Outposts {#outposts}
 - Added starting defenders to the outposts
-<p align="center">
-    <img src="/capturas/captura_fortines_1.png" style="width: 75%;  max-width: 768px;" alt="Gaulish outposts" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_fortines_2.png" style="width: 75%;  max-width: 768px;" alt="Outpost defenders" loading="lazy">
-</p>
+
+<span id="galeria-captura-fortines-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-fortines-1"><img src="/capturas/thumbs/captura_fortines_1.jpg" alt="Gaulish outposts" loading="lazy"></a>
+  <a href="#img-captura-fortines-2"><img src="/capturas/thumbs/captura_fortines_2.jpg" alt="Outpost defenders" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-fortines-1"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_1.png" alt="Gaulish outposts" loading="lazy"></div>
+<div class="lightbox" id="img-captura-fortines-2"><a href="#galeria-captura-fortines-1" class="cerrar">&times;</a><img src="/capturas/captura_fortines_2.png" alt="Outpost defenders" loading="lazy"></div>
 
 ### Animals {#animals}
 - Fixed the bug where deer got stuck at the map edges
@@ -462,12 +520,16 @@ directmusic
 ## 9. Winter biome fixes {#sec8}
 - Replaced the minimap images with the summer ones
 - Reduced the exposure (brightness) of the winter terrain textures
-<p align="center">
-    <img src="/capturas/captura_mapa_invierno_1.png" style="width: 75%;  max-width: 768px;" alt="Winter map" loading="lazy">
-</p>
-<p align="center">
-    <img src="/capturas/captura_decorados_inv_1.png" style="width: 75%;  max-width: 768px;" alt="Winter scenery" loading="lazy">
-</p>
+
+<span id="galeria-captura-mapa-invierno-1"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-captura-mapa-invierno-1"><img src="/capturas/thumbs/captura_mapa_invierno_1.jpg" alt="Winter map" loading="lazy"></a>
+  <a href="#img-captura-decorados-inv-1"><img src="/capturas/thumbs/captura_decorados_inv_1.jpg" alt="Winter scenery" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-captura-mapa-invierno-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_mapa_invierno_1.png" alt="Winter map" loading="lazy"></div>
+<div class="lightbox" id="img-captura-decorados-inv-1"><a href="#galeria-captura-mapa-invierno-1" class="cerrar">&times;</a><img src="/capturas/captura_decorados_inv_1.png" alt="Winter scenery" loading="lazy"></div>
 
 ## 10. Player colours {#sec9}
 
@@ -587,4 +649,103 @@ Attackers are level 1 during the first week and gain 3 levels for each full week
 ### Playable area {#mj-area}
 As in the *Defenders* map, **your units die if they leave the ring of stones**.
 
-## And many more undocumented changes... {#more}
+## 12. Remaster v1.0.0 {#sec11}
+
+### Advanced renderer {#rm-renderer}
+- Advanced renderer that replaces GDI. Configurable in *Options → Graphics → Renderer*
+- GDI can be enabled from the options (disables the new effects)
+
+### Scaling and shaders {#rm-scaling}
+
+| Key | Description |
+|---|---|
+| `Scaling` | The monitor keeps its resolution and the game is stretched to full screen. Filters: **Pixels**, **Sharp**, **Soft**, **xBR** and **Lanczos + CAS** |
+| `Brightness`, `Contrast`, `Gamma`, `Saturation`, `Sharpness` | Brightness, contrast, gamma, saturation and sharpness. Require the Advanced renderer |
+
+<span id="galeria-options"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-options"><img src="/capturas/amenaza-teuton/remaster/thumbs/options.jpg" alt="Options" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-options"><a href="#galeria-options" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/options.jpg" alt="Options" loading="lazy"></div>
+
+### Remastered sprites and terrain {#rm-sprites}
+- Sprites and terrain textures reprocessed with ESRGAN.
+- Winter sprites modified to reduce their brightness
+
+<span id="galeria-spritehd"></span>
+
+<div class="galeria" markdown="0">
+  <a href="#img-spritehd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritehd.jpg" alt="HD sprites" loading="lazy"></a>
+  <a href="#img-spritesd"><img src="/capturas/amenaza-teuton/remaster/thumbs/spritesd.jpg" alt="Original sprites" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-spritehd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritehd.jpg" alt="HD sprites" loading="lazy"></div>
+<div class="lightbox" id="img-spritesd"><a href="#galeria-spritehd" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/spritesd.jpg" alt="Original sprites" loading="lazy"></div>
+
+### Day/night cycle {#rm-daynight}
+- Day/night cycle, can be enabled for each scenario and controlled manually from .VS scripts
+- Visual effect only, does not affect gameplay.
+
+<span id="galeria-night"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-night"><img src="/capturas/amenaza-teuton/remaster/thumbs/night.jpg" alt="Night" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-night"><a href="#galeria-night" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/night.jpg" alt="Night" loading="lazy"></div>
+
+### Rain and snow {#rm-weather}
+- Rain and snow effects, can be enabled for each scenario and controlled manually from .VS scripts
+- Visual effect only, does not affect gameplay
+
+<span id="galeria-winter"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-winter"><img src="/capturas/amenaza-teuton/remaster/thumbs/winter.jpg" alt="Winter" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Winter" loading="lazy"></div>
+
+### Ship arrow volleys {#rm-ships}
+- Ships fire volleys of arrows. Visual only, does not affect damage
+
+<span id="galeria-ships"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-ships"><img src="/capturas/amenaza-teuton/remaster/thumbs/ships.jpg" alt="Ships" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-ships"><a href="#galeria-ships" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/ships.jpg" alt="Ships" loading="lazy"></div>
+
+### FPS counter {#rm-fps}
+- Only with the Advanced renderer. Shows the fps, the longest frame, RAM and CPU
+
+<span id="galeria-monitor"></span>
+
+<div class="galeria unica" markdown="0">
+  <a href="#img-monitor"><img src="/capturas/amenaza-teuton/remaster/thumbs/monitor.jpg" alt="Monitor" loading="lazy"></a>
+</div>
+
+<div class="lightbox" id="img-monitor"><a href="#galeria-monitor" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/monitor.jpg" alt="Monitor" loading="lazy"></div>
+
+### Fonts {#rm-fonts}
+- New fonts for texts
+
+### Performance {#rm-performance}
+- 17 game engine optimisations, ranging from the main game loop to specific functions
+
+### Gameplay {#rm-gameplay}
+- Units that cannot reach their target look for another one after 2 seconds (previously 15 seconds)
+- Box selection does not select mules if the selection includes any other type of unit
+
+### Majesty {#rm-majesty}
+- Day/night cycle and rain/snow effects controlled by .VS scripts
+
+### Fixes {#rm-fixes}
+- Fixed the `spread damage` speciality of the Iberian Archers and Slingers
+- Fixed the default population in the Skirmish UI
+- Fixed death sprites being drawn over other sprites
+- Fixed the crash when switching to an unsupported resolution in-game
+- Fixed Majesty towers being placed by the «Auto» mode of the editor wall tool
