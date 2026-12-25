@@ -561,7 +561,7 @@ Una modalità di sopravvivenza ispirata a *Majesty* e ai *roguelike*. Inizi con 
 Esiste anche una versione in rete per 2 giocatori, **Majesty J2**: ogni giocatore ha il suo Townhall, la sua dea e le sue unità, ed entrambi si difendono dalle stesse ondate.
 
 ### Obiettivo {#mj-goal}
-- **Vittoria:** resistere 52 settimane e sconfiggere il capo dell'ultima settimana con tutta la sua ondata.
+- **Vittoria:** resistere 16 settimane e sconfiggere il capo dell'ultima settimana con tutta la sua ondata.
 - **Sconfitta:** il nemico conquista il tuo Townhall o il tuo eroe muore.
 
 Inizi con 1500 d'oro, 100 di cibo e il tuo eroe dentro il Townhall: Cesare con i Romani, Larax con i Galli. L'eroe non può guidare truppe, ma riceve oggetti e benedizioni dalla dea.
@@ -575,8 +575,8 @@ Si può costruire solo dentro l'**area di costruzione**, il cerchio segnato da u
 |---|---|---|---|---|
 | Casa | 150 | 30 s | 3 | dall'inizio |
 | Campo | 200 | 15 s | 10 | dall'inizio |
-| Caserma | 1000 | 45 s | 2 | dall'inizio |
-| Torre | 600 | 30 s | 10 | dall'inizio |
+| Caserma | 1000 | 30 s | 1 | dall'inizio |
+| Torre | 600 | 30 s | 4 | dall'inizio |
 | Fabbro | 500 | 60 s | 1 | dall'inizio |
 | Taverna | 500 | 40 s | 1 | benedizione della dea |
 | Tempio | 800 | 60 s | 1 | benedizione della dea |
@@ -588,8 +588,8 @@ Si può costruire solo dentro l'**area di costruzione**, il cerchio segnato da u
 
 ### Rendite {#mj-income}
 Ogni minuto incassi:
-- **Casa:** 30 d'oro.
-- **Campo:** 10 di cibo.
+- **Casa:** 32 d'oro.
+- **Campo:** 20 di cibo.
 - **Taverna:** 40 d'oro.
 
 ### Produzione automatica {#mj-production}
@@ -597,9 +597,9 @@ Finché possiedi una caserma (o un tempio), ogni tipo di unità compare da solo 
 
 | Romano | Gallo | Tetto | Ogni | Richiede |
 |---|---|---|---|---|
-| Astato | Guerriero con spadone | 3 | 15 s | — |
-| Arciere | Arciere | 3 | 15 s | romano: miglioramento del fabbro |
-| Gladiatore | Lanciatore d'ascia | 2 | 20 s | miglioramento del fabbro |
+| Astato | Guerriero con spadone | 2 | 15 s | — |
+| Arciere | Arciere | 1 | 15 s | romano: miglioramento del fabbro |
+| Gladiatore | Lanciatore d'ascia | 1 | 20 s | miglioramento del fabbro |
 | Principe | Lanciere | 1 | 30 s | miglioramento del fabbro |
 | Esploratore | Cavaliere | 1 | 45 s | miglioramento del fabbro |
 | Pretoriano | Guerriera | 1 | 60 s | miglioramento del fabbro |
@@ -607,17 +607,26 @@ Finché possiedi una caserma (o un tempio), ogni tipo di unità compare da solo 
 
 **Fabbro:** ogni unità che lo richiede ha il suo miglioramento, lo stesso del gioco normale. Costa 500 d'oro e 30 s (arciere romano, gladiatore, lanciatore d'ascia), 1000 d'oro e 60 s (principe, lanciere, esploratore, cavaliere) o 1200 d'oro e 60 s (pretoriano, guerriera). Il miglioramento è permanente.
 
-**Taverna:** ogni livello di miglioramento alza di 1 il tetto di un tipo di unità, fino a 3 livelli per unità.
+**Taverna:** ogni livello di miglioramento alza di 1 il tetto di un tipo di unità, senza superare il suo tetto massimo.
 
-| Miglioramento | Oro | Tempo |
-|---|---|---|
-| Astati / guerrieri con spadone | 300 | 60 s |
-| Arcieri, gladiatori / lanciatori d'ascia | 400 | 60 s |
-| Principi / lancieri, esploratori / cavalieri | 800 | 90 s |
-| Pretoriani / guerriere | 1000 | 120 s |
-| Sacerdoti / druidi | 1000 | 50 s |
+| Miglioramento | Oro | Tempo | Tetto massimo |
+|---|---|---|---|
+| Astati / guerrieri con spadone | 150 | 15 s | 4 |
+| Arcieri | 300 | 30 s | 4 |
+| Gladiatori / lanciatori d'ascia | 300 | 30 s | 3 |
+| Principi / lancieri, esploratori / cavalieri | 500 | 50 s | 3 |
+| Pretoriani / guerriere | 600 | 60 s | 2 |
+| Sacerdoti / druidi | 600 | 60 s | 3 |
 
-**Arena:** l'addestramento costa 500 d'oro e 100 di cibo, dura 60 s e fa salire **di 1 livello tutte le tue unità militari**, eroe compreso, fino al livello 20. Si può ripetere senza limiti, uno alla volta.
+**Arena:** l'addestramento costa 200 d'oro e 100 di cibo, dura 30 s e fa salire **di 1 livello tutte le tue unità militari**, eroe compreso, fino al livello 20. Si può ripetere senza limiti, uno alla volta.
+
+L'arena ha anche tre miglioramenti per il **livello delle reclute**, da ricercare in ordine. Le nuove truppe (produzione automatica e doni della dea) arrivano con quel livello; quelle che hai già non cambiano.
+
+| Livello delle reclute | Oro | Cibo | Tempo |
+|---|---|---|---|
+| 4 | 250 | 100 | 60 s |
+| 8 | 500 | 150 | 60 s |
+| 12 | 1000 | 250 | 60 s |
 
 ### Benedizioni della dea {#mj-blessings}
 Dopo ogni ondata superata, la dea ti offre **3 doni a caso** e ne scegli uno:
@@ -625,7 +634,6 @@ Dopo ogni ondata superata, la dea ti offre **3 doni a caso** e ne scegli uno:
 - Truppe: fanteria, arcieri e, dalla settimana 2, unità d'élite della caserma; sacerdoti o druidi del tempio; guardie dell'arena. Vengono offerte solo se possiedi l'edificio da cui escono.
 - Cure.
 - 2 livelli per i tuoi guerrieri.
-- +20 di popolazione.
 - 10 % di sconto sulle costruzioni (una sola volta).
 - Ritardare di un giorno la prossima ondata.
 - Sbloccare la taverna, il tempio o l'arena.
@@ -633,18 +641,24 @@ Dopo ogni ondata superata, la dea ti offre **3 doni a caso** e ne scegli uno:
 - **Bonus dell'eroe**, ognuno una sola volta: «Lama benedetta» (+10 attacco), «Scudo divino» (+10 difesa) e «Vigore degli dei» (+200 salute massima). Si perdono se cambi mappa.
 
 ### Ondate {#mj-waves}
-Ogni giorno (1 minuto) arriva un'ondata da uno dei punti d'ingresso della mappa e marcia contro il tuo Townhall. La prima arriva dopo 30 s. Il calendario avanza per giorni, settimane e mesi («Mese 1, settimana 2, giorno 3»).
+Ogni giorno (45 s) arriva un'ondata da uno dei punti d'ingresso della mappa e marcia contro il tuo Townhall. La prima arriva dopo 15 s. Il calendario avanza per giorni, settimane e mesi («Mese 1, settimana 2, giorno 3»); ogni mese ha 4 settimane.
 
-**Ogni settimana attacca una razza diversa**, scelta a caso e mai la stessa per due settimane di fila. Le ondate crescono ogni giorno e aggiungono nuove truppe con il passare delle settimane. Il **giorno 7** (lungo 2 minuti) arriva il suo capo con la scorta:
+**Ogni settimana attacca una razza diversa**, scelta a caso e mai la stessa per due settimane di fila. Le truppe cambiano a seconda del giorno, e le ondate crescono ogni settimana e aggiungono nuove truppe. Il **giorno 7** (lungo 1 minuto) arriva il suo capo con la scorta:
 
 | Razza | Truppe | Capo (giorno 7) |
 |---|---|---|
-| Teutoni | Guerrieri e arcieri teutoni, cavalieri teutoni e lupi | Lupi teutoni (3, +1 ogni 2 settimane) |
-| Romani | Astato, Arciere, Gladiatore, Principe, Esploratore, Pretoriano | Elefante da guerra (+1 ogni settimana) |
-| Galli | Guerriero con spadone, Arciere, Lanciatore d'ascia, Lanciere, Cavaliere, Guerriera | Lord Vichingo (+1 ogni 2 settimane) |
-| Iberi | Miliziano, Arciere, Difensore, Fromboliere, Cavalleria | Montanari (4, +1 ogni 2 settimane) |
+| Teutoni | Guerrieri e arcieri teutoni, cavalieri teutoni e lupi | Lupi teutoni (3, +1 ogni mese, massimo 6) |
+| Romani | Astato, Arciere, Gladiatore, Principe, Esploratore, Pretoriano; dal mese 3, Liberto | Elefante da guerra (1, +1 ogni mese, massimo 4) |
+| Galli | Guerriero con spadone, Arciere, Lanciatore d'ascia, Lanciere, Cavaliere, Guerriera | Lord Vichingo (1, +1 ogni mese, massimo 4) |
+| Iberi | Miliziano, Arciere, Difensore, Fromboliere, Cavalleria; dal mese 3, Guardia scelta e Montanaro | Montanari (4, +1 ogni mese, massimo 8) |
 
-Gli attaccanti sono di livello 1 la prima settimana e guadagnano 3 livelli per ogni settimana completa. I capi hanno livelli extra.
+Dal **mese 3**, ogni ondata porta anche un gruppo di rinforzo: 3 unità nel mese 3 e 4 nel mese 4. Nel **mese 4**, la scorta del capo conta altri 4 arcieri.
+
+Gli attaccanti partono dal livello 1 e guadagnano 2 livelli ogni 7 ondate; quella del giorno 7 ha già l'aumento. I capi hanno livelli extra: +8 l'Elefante da guerra e il Lord Vichingo, +6 i lupi e i montanari. Nessun attaccante, capo incluso, supera il livello massimo del mese:
+
+| Mese | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Livello massimo | 7 | 18 | 30 | 42 |
 
 ### Area di gioco {#mj-area}
 Come nella mappa *Defenders*, **le tue unità muoiono se escono dall'anello di pietre**.
@@ -707,6 +721,39 @@ Come nella mappa *Defenders*, **le tue unità muoiono se escono dall'anello di p
 </div>
 
 <div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Inverno" loading="lazy"></div>
+
+### Funzioni degli script .VS {#rm-scripts}
+
+Gli script `.VS` possono controllare l'ora del giorno, l'oscurità, la pioggia, la neve e il vento.
+
+| Funzione | Descrizione |
+|---|---|
+| `void SetDayNight(int on)` | Attiva (1) o disattiva (0) il ciclo giorno/notte |
+| `int GetDayNight()` | 1 se il ciclo è attivo |
+| `void SetDayTime(int ora, int minuto)` | Passa direttamente a quell'ora |
+| `int GetDayTime()` | Minuti dalla mezzanotte (0 a 1439); -1 senza ciclo |
+| `void SetDaySpeed(int percentuale)` | Velocità dell'orologio: 0 fermo, 100 normale, 1000 massimo |
+| `void SetDayLength(int minuti)` | Durata del giorno completo in minuti: 1 a 240; 0 = quella normale (24) |
+| `int IsNight()` | 1 se è notte |
+| `void SetNight(int livello)` | Notte fissa, con il ciclo disattivato: 0 giorno, 100 notte fonda |
+| `int GetNight()` | Livello di notte attualmente visualizzato (0 a 100) |
+| `void SetBlackout(int percentuale)` | Oscurità aggiuntiva, per dissolvenze in nero: 0 nessuna, 100 nero |
+| `void SetWeather(int tipo, int intensita)` | Tipo: 0 sereno, 1 pioggia, 2 neve; -1 restituisce il controllo al meteo automatico. Intensità: 0 a 100 (pioggia superiore a 70 = temporale) |
+| `int GetWeather()` | Tipo di tempo attuale (0, 1 o 2) |
+| `int GetWeatherIntensity()` | Intensità attuale (0 a 100) |
+| `void SetWeatherAuto(int on)` | Attiva (1) o disattiva (0) il meteo automatico |
+| `void Lightning()` | Lancia un lampo; visibile solo se sta piovendo |
+| `void SetWind(int vento)` | Inclinazione della pioggia e della neve: -100 (sinistra) a 100 (destra). Fuori da questo intervallo, vento automatico |
+
+Esempio, notte fissa con temporale e vento forte:
+
+```c
+SetDayNight(1);
+SetDaySpeed(0);
+SetDayTime(0, 0);
+SetWeather(1, 90);
+SetWind(-60);
+```
 
 ### Raffiche di frecce delle navi {#rm-ships}
 - Le navi scagliano raffiche di frecce. Solo visivo, non influisce sul danno

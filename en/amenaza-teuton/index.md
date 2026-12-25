@@ -561,7 +561,7 @@ A survival mode inspired by *Majesty* and *roguelike* games. You start with noth
 There is also a 2-player network version, **Majesty J2**: each player has their own Townhall, goddess and units, and both defend against the same waves.
 
 ### Goal {#mj-goal}
-- **Victory:** hold out for 52 weeks and defeat the boss of the last week along with its whole wave.
+- **Victory:** hold out for 16 weeks and defeat the boss of the last week along with its whole wave.
 - **Defeat:** the enemy takes your Townhall, or your hero dies.
 
 You start with 1500 gold, 100 food and your hero inside the Townhall: Caesar for the Romans, Larax for the Gauls. The hero cannot lead troops, but receives items and blessings from the goddess.
@@ -575,8 +575,8 @@ You can only build inside the **building area**, the circle marked by a ring of 
 |---|---|---|---|---|
 | House | 150 | 30 s | 3 | from the start |
 | Field | 200 | 15 s | 10 | from the start |
-| Barracks | 1000 | 45 s | 2 | from the start |
-| Tower | 600 | 30 s | 10 | from the start |
+| Barracks | 1000 | 30 s | 1 | from the start |
+| Tower | 600 | 30 s | 4 | from the start |
 | Blacksmith | 500 | 60 s | 1 | from the start |
 | Tavern | 500 | 40 s | 1 | goddess blessing |
 | Temple | 800 | 60 s | 1 | goddess blessing |
@@ -588,8 +588,8 @@ You can only build inside the **building area**, the circle marked by a ring of 
 
 ### Income {#mj-income}
 Every minute you collect:
-- **House:** 30 gold.
-- **Field:** 10 food.
+- **House:** 32 gold.
+- **Field:** 20 food.
 - **Tavern:** 40 gold.
 
 ### Automatic production {#mj-production}
@@ -597,9 +597,9 @@ While you own a barracks (or a temple), each unit type appears on its own every 
 
 | Roman | Gaul | Cap | Every | Requires |
 |---|---|---|---|---|
-| Hastatus | Swordsman | 3 | 15 s | — |
-| Archer | Archer | 3 | 15 s | Roman: blacksmith upgrade |
-| Gladiator | Axeman | 2 | 20 s | blacksmith upgrade |
+| Hastatus | Swordsman | 2 | 15 s | — |
+| Archer | Archer | 1 | 15 s | Roman: blacksmith upgrade |
+| Gladiator | Axeman | 1 | 20 s | blacksmith upgrade |
 | Principle | Spearman | 1 | 30 s | blacksmith upgrade |
 | Scout | Horseman | 1 | 45 s | blacksmith upgrade |
 | Praetorian | Woman Warrior | 1 | 60 s | blacksmith upgrade |
@@ -607,17 +607,26 @@ While you own a barracks (or a temple), each unit type appears on its own every 
 
 **Blacksmith:** each unit that needs it has its own upgrade, the same one as in the normal game. It costs 500 gold and 30 s (Roman archer, gladiator, axeman), 1000 gold and 60 s (principle, spearman, scout, horseman) or 1200 gold and 60 s (praetorian, woman warrior). The upgrade is permanent.
 
-**Tavern:** each upgrade level raises the cap of one unit type by 1, up to 3 levels per unit.
+**Tavern:** each upgrade level raises the cap of one unit type by 1, up to its maximum cap.
 
-| Upgrade | Gold | Time |
-|---|---|---|
-| Hastati / swordsmen | 300 | 60 s |
-| Archers, gladiators / axemen | 400 | 60 s |
-| Principles / spearmen, scouts / horsemen | 800 | 90 s |
-| Praetorians / woman warriors | 1000 | 120 s |
-| Priests / druids | 1000 | 50 s |
+| Upgrade | Gold | Time | Maximum cap |
+|---|---|---|---|
+| Hastati / swordsmen | 150 | 15 s | 4 |
+| Archers | 300 | 30 s | 4 |
+| Gladiators / axemen | 300 | 30 s | 3 |
+| Principles / spearmen, scouts / horsemen | 500 | 50 s | 3 |
+| Praetorians / woman warriors | 600 | 60 s | 2 |
+| Priests / druids | 600 | 60 s | 3 |
 
-**Arena:** training costs 500 gold and 100 food, takes 60 s and raises **all your military units by 1 level**, hero included, up to level 20. It can be repeated without limit, one at a time.
+**Arena:** training costs 200 gold and 100 food, takes 30 s and raises **all your military units by 1 level**, hero included, up to level 20. It can be repeated without limit, one at a time.
+
+The arena also has three upgrades for the **level of recruits**, researched in order. New troops (automatic production and gifts from the goddess) arrive at that level; the ones you already have do not change.
+
+| Recruit level | Gold | Food | Time |
+|---|---|---|---|
+| 4 | 250 | 100 | 60 s |
+| 8 | 500 | 150 | 60 s |
+| 12 | 1000 | 250 | 60 s |
 
 ### Blessings of the goddess {#mj-blessings}
 After each wave you survive, the goddess offers **3 random gifts** and you choose one:
@@ -625,7 +634,6 @@ After each wave you survive, the goddess offers **3 random gifts** and you choos
 - Troops: infantry, archers and, from week 2, elite barracks units; priests or druids from the temple; guards from the arena. They are only offered if you own the building they come from.
 - Healing.
 - 2 levels for your warriors.
-- +20 population.
 - 10 % discount on construction (once).
 - Delay the next wave by one day.
 - Unlock the tavern, temple or arena.
@@ -633,18 +641,24 @@ After each wave you survive, the goddess offers **3 random gifts** and you choos
 - **Hero bonuses**, each one only once: "Blessed blade" (+10 attack), "Divine shield" (+10 defence) and "Vigor of the gods" (+200 maximum health). They are lost if you change map.
 
 ### Waves {#mj-waves}
-Every day (1 minute) a wave arrives from one of the map's entry points and marches on your Townhall. The first one arrives after 30 s. The calendar advances in days, weeks and months ("Month 1, week 2, day 3").
+Every day (45 s) a wave arrives from one of the map's entry points and marches on your Townhall. The first one arrives after 15 s. The calendar advances in days, weeks and months ("Month 1, week 2, day 3"); each month has 4 weeks.
 
-**Each week a different race attacks**, chosen at random and never the same two weeks in a row. Waves grow every day and add new troops as the weeks go by. On **day 7** (2 minutes long) its boss arrives with an escort:
+**Each week a different race attacks**, chosen at random and never the same two weeks in a row. The troops change with the day, and waves grow every week and add new troops. On **day 7** (1 minute long) its boss arrives with an escort:
 
 | Race | Troops | Boss (day 7) |
 |---|---|---|
-| Teutons | Teuton swordsmen and archers, Teuton raiders and wolves | Teuton wolves (3, +1 every 2 weeks) |
-| Romans | Hastatus, Archer, Gladiator, Principle, Scout, Praetorian | War Elephant (+1 every week) |
-| Gauls | Swordsman, Archer, Axeman, Spearman, Horseman, Woman Warrior | Viking Lord (+1 every 2 weeks) |
-| Iberians | Militiaman, Archer, Defender, Slinger, Cavalry | Mountaineers (4, +1 every 2 weeks) |
+| Teutons | Teuton swordsmen and archers, Teuton raiders and wolves | Teuton wolves (3, +1 every month, maximum 6) |
+| Romans | Hastatus, Archer, Gladiator, Principle, Scout, Praetorian; from month 3, Liberatus | War Elephant (1, +1 every month, maximum 4) |
+| Gauls | Swordsman, Archer, Axeman, Spearman, Horseman, Woman Warrior | Viking Lord (1, +1 every month, maximum 4) |
+| Iberians | Militiaman, Archer, Defender, Slinger, Cavalry; from month 3, Elite Guard and Mountaineer | Mountaineers (4, +1 every month, maximum 8) |
 
-Attackers are level 1 during the first week and gain 3 levels for each full week. Bosses get extra levels.
+From **month 3**, every wave also brings a group of reinforcements: 3 units in month 3 and 4 in month 4. In **month 4**, the boss's escort gains another 4 archers.
+
+Attackers start at level 1 and gain 2 levels every 7 waves; the day 7 wave already has the increase. Bosses get extra levels: +8 for the War Elephant and the Viking Lord, +6 for the wolves and the mountaineers. No attacker, bosses included, exceeds the maximum level for the month:
+
+| Month | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Maximum level | 7 | 18 | 30 | 42 |
 
 ### Playable area {#mj-area}
 As in the *Defenders* map, **your units die if they leave the ring of stones**.
@@ -707,6 +721,39 @@ As in the *Defenders* map, **your units die if they leave the ring of stones**.
 </div>
 
 <div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Winter" loading="lazy"></div>
+
+### .VS script functions {#rm-scripts}
+
+`.VS` scripts can control the time of day, darkness, rain, snow and wind.
+
+| Function | Description |
+|---|---|
+| `void SetDayNight(int on)` | Turns the day/night cycle on (1) or off (0) |
+| `int GetDayNight()` | 1 if the cycle is on |
+| `void SetDayTime(int hour, int minute)` | Jumps to that time |
+| `int GetDayTime()` | Minutes since midnight (0 to 1439); -1 without a cycle |
+| `void SetDaySpeed(int percent)` | Clock speed: 0 stopped, 100 normal, 1000 maximum |
+| `void SetDayLength(int minutes)` | Length of a full day: 1 to 240; 0 = the normal length (24) |
+| `int IsNight()` | 1 if it is night |
+| `void SetNight(int level)` | Fixed night, with the cycle off: 0 daylight, 100 full night |
+| `int GetNight()` | Night level currently displayed (0 to 100) |
+| `void SetBlackout(int percent)` | Extra darkness, for fades to black: 0 none, 100 black |
+| `void SetWeather(int type, int intensity)` | Type: 0 clear, 1 rain, 2 snow; -1 hands control back to the automatic weather. Intensity: 0 to 100 (rain above 70 = thunderstorm) |
+| `int GetWeather()` | Current weather type (0, 1 or 2) |
+| `int GetWeatherIntensity()` | Current intensity (0 to 100) |
+| `void SetWeatherAuto(int on)` | Turns automatic weather on (1) or off (0) |
+| `void Lightning()` | Triggers a lightning flash; only visible while it is raining |
+| `void SetWind(int wind)` | Slant of the rain and snow: -100 (left) to 100 (right). Outside that range, automatic wind |
+
+Example, fixed night with a thunderstorm and strong wind:
+
+```c
+SetDayNight(1);
+SetDaySpeed(0);
+SetDayTime(0, 0);
+SetWeather(1, 90);
+SetWind(-60);
+```
 
 ### Ship arrow volleys {#rm-ships}
 - Ships fire volleys of arrows. Visual only, does not affect damage

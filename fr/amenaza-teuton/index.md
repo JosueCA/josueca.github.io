@@ -561,7 +561,7 @@ Un mode de survie inspiré de *Majesty* et des *roguelike*. Vous commencez avec 
 Il existe aussi une version réseau à 2 joueurs, **Majesty J2** : chaque joueur a son Townhall, sa déesse et ses unités, et tous deux se défendent contre les mêmes vagues.
 
 ### Objectif {#mj-goal}
-- **Victoire :** tenir 52 semaines et vaincre le chef de la dernière semaine avec toute sa vague.
+- **Victoire :** tenir 16 semaines et vaincre le chef de la dernière semaine avec toute sa vague.
 - **Défaite :** l'ennemi prend votre Townhall ou votre héros meurt.
 
 Vous commencez avec 1500 d'or, 100 de nourriture et votre héros dans le Townhall : César avec les Romains, Larax avec les Gaulois. Le héros ne peut pas mener de troupes, mais reçoit des objets et des bénédictions de la déesse.
@@ -575,8 +575,8 @@ On ne peut construire que dans la **zone de construction**, le cercle marqué pa
 |---|---|---|---|---|
 | Maison | 150 | 30 s | 3 | dès le début |
 | Champ | 200 | 15 s | 10 | dès le début |
-| Caserne | 1000 | 45 s | 2 | dès le début |
-| Tour | 600 | 30 s | 10 | dès le début |
+| Caserne | 1000 | 30 s | 1 | dès le début |
+| Tour | 600 | 30 s | 4 | dès le début |
 | Forge | 500 | 60 s | 1 | dès le début |
 | Taverne | 500 | 40 s | 1 | bénédiction de la déesse |
 | Temple | 800 | 60 s | 1 | bénédiction de la déesse |
@@ -588,8 +588,8 @@ On ne peut construire que dans la **zone de construction**, le cercle marqué pa
 
 ### Revenus {#mj-income}
 Chaque minute, vous recevez :
-- **Maison :** 30 d'or.
-- **Champ :** 10 de nourriture.
+- **Maison :** 32 d'or.
+- **Champ :** 20 de nourriture.
 - **Taverne :** 40 d'or.
 
 ### Production automatique {#mj-production}
@@ -597,9 +597,9 @@ Tant que vous possédez une caserne (ou un temple), chaque type d'unité appara�
 
 | Romain | Gaulois | Plafond | Toutes les | Nécessite |
 |---|---|---|---|---|
-| Recrue | Épéiste | 3 | 15 s | — |
-| Archer | Archer | 3 | 15 s | romain : amélioration de la forge |
-| Gladiateur | Porteur de hache | 2 | 20 s | amélioration de la forge |
+| Recrue | Épéiste | 2 | 15 s | — |
+| Archer | Archer | 1 | 15 s | romain : amélioration de la forge |
+| Gladiateur | Porteur de hache | 1 | 20 s | amélioration de la forge |
 | Vétéran | Lancier | 1 | 30 s | amélioration de la forge |
 | Éclaireur | Cavalier | 1 | 45 s | amélioration de la forge |
 | Prétorien | Guerrière | 1 | 60 s | amélioration de la forge |
@@ -607,17 +607,26 @@ Tant que vous possédez une caserne (ou un temple), chaque type d'unité appara�
 
 **Forge :** chaque unité qui en a besoin a son amélioration, la même que dans le jeu normal. Elle coûte 500 d'or et 30 s (archer romain, gladiateur, porteur de hache), 1000 d'or et 60 s (vétéran, lancier, éclaireur, cavalier) ou 1200 d'or et 60 s (prétorien, guerrière). L'amélioration est définitive.
 
-**Taverne :** chaque niveau d'amélioration augmente de 1 le plafond d'un type d'unité, jusqu'à 3 niveaux par unité.
+**Taverne :** chaque niveau d'amélioration augmente de 1 le plafond d'un type d'unité, sans dépasser son plafond maximum.
 
-| Amélioration | Or | Durée |
-|---|---|---|
-| Recrues / épéistes | 300 | 60 s |
-| Archers, gladiateurs / porteurs de hache | 400 | 60 s |
-| Vétérans / lanciers, éclaireurs / cavaliers | 800 | 90 s |
-| Prétoriens / guerrières | 1000 | 120 s |
-| Prêtres / druides | 1000 | 50 s |
+| Amélioration | Or | Durée | Plafond maximum |
+|---|---|---|---|
+| Recrues / épéistes | 150 | 15 s | 4 |
+| Archers | 300 | 30 s | 4 |
+| Gladiateurs / porteurs de hache | 300 | 30 s | 3 |
+| Vétérans / lanciers, éclaireurs / cavaliers | 500 | 50 s | 3 |
+| Prétoriens / guerrières | 600 | 60 s | 2 |
+| Prêtres / druides | 600 | 60 s | 3 |
 
-**Arène :** l'entraînement coûte 500 d'or et 100 de nourriture, dure 60 s et fait monter **toutes vos unités militaires d'un niveau**, héros compris, jusqu'au niveau 20. Il peut être répété sans limite, un à la fois.
+**Arène :** l'entraînement coûte 200 d'or et 100 de nourriture, dure 30 s et fait monter **toutes vos unités militaires d'un niveau**, héros compris, jusqu'au niveau 20. Il peut être répété sans limite, un à la fois.
+
+L'arène propose aussi trois améliorations du **niveau des nouvelles troupes**, à rechercher dans l'ordre. Les troupes créées ensuite (production automatique et cadeaux de la déesse) arrivent à ce niveau ; celles que vous avez déjà ne changent pas.
+
+| Niveau des nouvelles troupes | Or | Nourriture | Durée |
+|---|---|---|---|
+| 4 | 250 | 100 | 60 s |
+| 8 | 500 | 150 | 60 s |
+| 12 | 1000 | 250 | 60 s |
 
 ### Bénédictions de la déesse {#mj-blessings}
 Après chaque vague repoussée, la déesse vous offre **3 cadeaux au hasard** et vous en choisissez un :
@@ -625,7 +634,6 @@ Après chaque vague repoussée, la déesse vous offre **3 cadeaux au hasard** et
 - Troupes : infanterie, archers et, à partir de la semaine 2, unités d'élite de la caserne ; prêtres ou druides du temple ; gardes de l'arène. Elles ne sont proposées que si vous possédez le bâtiment d'où elles sortent.
 - Soins.
 - 2 niveaux pour vos guerriers.
-- +20 de population.
 - 10 % de réduction sur les constructions (une seule fois).
 - Retarder la prochaine vague d'un jour.
 - Débloquer la taverne, le temple ou l'arène.
@@ -633,18 +641,24 @@ Après chaque vague repoussée, la déesse vous offre **3 cadeaux au hasard** et
 - **Bonus du héros**, chacun une seule fois : « Lame bénie » (+10 en attaque), « Bouclier divin » (+10 en défense) et « Vigueur des dieux » (+200 de santé maximale). Ils sont perdus si vous changez de carte.
 
 ### Vagues {#mj-waves}
-Chaque jour (1 minute), une vague arrive par l'un des points d'entrée de la carte et marche sur votre Townhall. La première arrive au bout de 30 s. Le calendrier avance en jours, semaines et mois (« Mois 1, semaine 2, jour 3 »).
+Chaque jour (45 s), une vague arrive par l'un des points d'entrée de la carte et marche sur votre Townhall. La première arrive au bout de 15 s. Le calendrier avance en jours, semaines et mois (« Mois 1, semaine 2, jour 3 ») ; chaque mois compte 4 semaines.
 
-**Chaque semaine, une race différente attaque**, tirée au hasard et jamais la même deux semaines de suite. Les vagues grossissent chaque jour et ajoutent de nouvelles troupes au fil des semaines. Le **jour 7** (qui dure 2 minutes), son chef arrive avec une escorte :
+**Chaque semaine, une race différente attaque**, tirée au hasard et jamais la même deux semaines de suite. Les troupes changent selon le jour, et les vagues grossissent chaque semaine et ajoutent de nouvelles troupes. Le **jour 7** (qui dure 1 minute), son chef arrive avec une escorte :
 
 | Race | Troupes | Chef (jour 7) |
 |---|---|---|
-| Teutons | Épéistes et archers teutons, cavaliers teutons et loups | Loups teutons (3, +1 toutes les 2 semaines) |
-| Romains | Recrue, Archer, Gladiateur, Vétéran, Éclaireur, Prétorien | Éléphant de guerre (+1 chaque semaine) |
-| Gaulois | Épéiste, Archer, Porteur de hache, Lancier, Cavalier, Guerrière | Seigneur viking (+1 toutes les 2 semaines) |
-| Ibères | Milicien, Archer, Défenseur, Frondeur, Cavalerie | Montagnards (4, +1 toutes les 2 semaines) |
+| Teutons | Épéistes et archers teutons, cavaliers teutons et loups | Loups teutons (3, +1 chaque mois, maximum 6) |
+| Romains | Recrue, Archer, Gladiateur, Vétéran, Éclaireur, Prétorien ; à partir du mois 3, Affranchi | Éléphant de guerre (1, +1 chaque mois, maximum 4) |
+| Gaulois | Épéiste, Archer, Porteur de hache, Lancier, Cavalier, Guerrière | Seigneur viking (1, +1 chaque mois, maximum 4) |
+| Ibères | Milicien, Archer, Défenseur, Frondeur, Cavalerie ; à partir du mois 3, Garde d'élite et Montagnard | Montagnards (4, +1 chaque mois, maximum 8) |
 
-Les assaillants sont de niveau 1 la première semaine et gagnent 3 niveaux par semaine complète. Les chefs ont des niveaux supplémentaires.
+À partir du **mois 3**, chaque vague amène en plus un groupe de renfort : 3 unités le mois 3 et 4 le mois 4. Le **mois 4**, l'escorte du chef compte 4 archers de plus.
+
+Les assaillants commencent au niveau 1 et gagnent 2 niveaux toutes les 7 vagues ; celle du jour 7 bénéficie déjà de la hausse. Les chefs ont des niveaux supplémentaires : +8 pour l'Éléphant de guerre et le Seigneur viking, +6 pour les loups et les montagnards. Aucun assaillant, chef compris, ne dépasse le niveau maximum du mois :
+
+| Mois | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Niveau maximum | 7 | 18 | 30 | 42 |
 
 ### Zone de jeu {#mj-area}
 Comme sur la carte *Defenders*, **vos unités meurent si elles sortent de l'anneau de pierres**.
@@ -707,6 +721,39 @@ Comme sur la carte *Defenders*, **vos unités meurent si elles sortent de l'anne
 </div>
 
 <div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Hiver" loading="lazy"></div>
+
+### Fonctions de script .VS {#rm-scripts}
+
+Les scripts `.VS` peuvent contrôler l'heure du jour, l'obscurité, la pluie, la neige et le vent.
+
+| Fonction | Description |
+|---|---|
+| `void SetDayNight(int on)` | Active (1) ou désactive (0) le cycle jour/nuit |
+| `int GetDayNight()` | 1 si le cycle est activé |
+| `void SetDayTime(int heure, int minute)` | Passe directement à cette heure |
+| `int GetDayTime()` | Minutes depuis minuit (0 à 1439) ; -1 sans cycle |
+| `void SetDaySpeed(int pourcentage)` | Vitesse de l'horloge : 0 arrêtée, 100 normale, 1000 maximum |
+| `void SetDayLength(int minutes)` | Durée d'une journée complète en minutes : 1 à 240 ; 0 = la durée normale (24) |
+| `int IsNight()` | 1 s'il fait nuit |
+| `void SetNight(int niveau)` | Nuit fixe, avec le cycle désactivé : 0 plein jour, 100 nuit noire |
+| `int GetNight()` | Niveau de nuit actuellement affiché (0 à 100) |
+| `void SetBlackout(int pourcentage)` | Obscurité supplémentaire, pour les fondus au noir : 0 aucune, 100 noir |
+| `void SetWeather(int type, int intensite)` | Type : 0 dégagé, 1 pluie, 2 neige ; -1 rend le contrôle à la météo automatique. Intensité : 0 à 100 (pluie supérieure à 70 = orage) |
+| `int GetWeather()` | Type de temps actuel (0, 1 ou 2) |
+| `int GetWeatherIntensity()` | Intensité actuelle (0 à 100) |
+| `void SetWeatherAuto(int on)` | Active (1) ou désactive (0) la météo automatique |
+| `void Lightning()` | Déclenche un éclair ; visible uniquement s'il pleut |
+| `void SetWind(int vent)` | Inclinaison de la pluie et de la neige : -100 (gauche) à 100 (droite). Hors de cette plage, vent automatique |
+
+Exemple, nuit fixe avec orage et vent fort :
+
+```c
+SetDayNight(1);
+SetDaySpeed(0);
+SetDayTime(0, 0);
+SetWeather(1, 90);
+SetWind(-60);
+```
 
 ### Salves de flèches des navires {#rm-ships}
 - Les navires tirent des salves de flèches. Uniquement visuel, sans incidence sur les dégâts

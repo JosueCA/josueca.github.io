@@ -561,7 +561,7 @@ Ein Überlebensmodus nach dem Vorbild von *Majesty* und *Roguelikes*. Ihr beginn
 Es gibt auch eine Netzwerkversion für 2 Spieler, **Majesty J2**: Jeder Spieler hat seinen eigenen Townhall, seine Göttin und seine Einheiten, und beide verteidigen sich gegen dieselben Wellen.
 
 ### Ziel {#mj-goal}
-- **Sieg:** 52 Wochen durchhalten und den Anführer der letzten Woche samt seiner ganzen Welle besiegen.
+- **Sieg:** 16 Wochen durchhalten und den Anführer der letzten Woche samt seiner ganzen Welle besiegen.
 - **Niederlage:** Der Feind erobert Euren Townhall oder Euer Held stirbt.
 
 Ihr beginnt mit 1500 Gold, 100 Nahrung und Eurem Helden im Townhall: Caesar bei den Römern, Larax bei den Galliern. Der Held kann keine Truppen führen, erhält aber Gegenstände und Segen von der Göttin.
@@ -575,8 +575,8 @@ Gebaut werden kann nur im **Baugebiet**, dem durch einen Steinring markierten Kr
 |---|---|---|---|---|
 | Haus | 150 | 30 s | 3 | von Anfang an |
 | Feld | 200 | 15 s | 10 | von Anfang an |
-| Kaserne | 1000 | 45 s | 2 | von Anfang an |
-| Turm | 600 | 30 s | 10 | von Anfang an |
+| Kaserne | 1000 | 30 s | 1 | von Anfang an |
+| Turm | 600 | 30 s | 4 | von Anfang an |
 | Schmiede | 500 | 60 s | 1 | von Anfang an |
 | Taverne | 500 | 40 s | 1 | Segen der Göttin |
 | Tempel | 800 | 60 s | 1 | Segen der Göttin |
@@ -588,8 +588,8 @@ Gebaut werden kann nur im **Baugebiet**, dem durch einen Steinring markierten Kr
 
 ### Einnahmen {#mj-income}
 Jede Minute erhaltet Ihr:
-- **Haus:** 30 Gold.
-- **Feld:** 10 Nahrung.
+- **Haus:** 32 Gold.
+- **Feld:** 20 Nahrung.
 - **Taverne:** 40 Gold.
 
 ### Automatische Produktion {#mj-production}
@@ -597,9 +597,9 @@ Solange Ihr eine Kaserne (oder einen Tempel) besitzt, erscheint jeder Einheitent
 
 | Römer | Gallier | Obergrenze | Alle | Benötigt |
 |---|---|---|---|---|
-| Hastatus | Schwertkämpfer | 3 | 15 s | — |
-| Bogenschütze | Bogenschütze | 3 | 15 s | Römer: Verbesserung der Schmiede |
-| Gladiator | Axtkämpfer | 2 | 20 s | Verbesserung der Schmiede |
+| Hastatus | Schwertkämpfer | 2 | 15 s | — |
+| Bogenschütze | Bogenschütze | 1 | 15 s | Römer: Verbesserung der Schmiede |
+| Gladiator | Axtkämpfer | 1 | 20 s | Verbesserung der Schmiede |
 | Speerkämpfer | Speerkämpfer | 1 | 30 s | Verbesserung der Schmiede |
 | Späher | Reiter | 1 | 45 s | Verbesserung der Schmiede |
 | Prätorianer | Kriegerin | 1 | 60 s | Verbesserung der Schmiede |
@@ -607,17 +607,26 @@ Solange Ihr eine Kaserne (oder einen Tempel) besitzt, erscheint jeder Einheitent
 
 **Schmiede:** Jede Einheit, die eine braucht, hat ihre eigene Verbesserung, dieselbe wie im normalen Spiel. Sie kostet 500 Gold und 30 s (römischer Bogenschütze, Gladiator, Axtkämpfer), 1000 Gold und 60 s (Speerkämpfer, Späher, Reiter) oder 1200 Gold und 60 s (Prätorianer, Kriegerin). Die Verbesserung bleibt dauerhaft.
 
-**Taverne:** Jede Verbesserungsstufe erhöht die Obergrenze eines Einheitentyps um 1, bis zu 3 Stufen pro Einheit.
+**Taverne:** Jede Verbesserungsstufe erhöht die Obergrenze eines Einheitentyps um 1, höchstens bis zu seiner maximalen Obergrenze.
 
-| Verbesserung | Gold | Dauer |
-|---|---|---|
-| Hastati / Schwertkämpfer | 300 | 60 s |
-| Bogenschützen, Gladiatoren / Axtkämpfer | 400 | 60 s |
-| Speerkämpfer, Späher / Reiter | 800 | 90 s |
-| Prätorianer / Kriegerinnen | 1000 | 120 s |
-| Priester / Druiden | 1000 | 50 s |
+| Verbesserung | Gold | Dauer | Maximale Obergrenze |
+|---|---|---|---|
+| Hastati / Schwertkämpfer | 150 | 15 s | 4 |
+| Bogenschützen | 300 | 30 s | 4 |
+| Gladiatoren / Axtkämpfer | 300 | 30 s | 3 |
+| Speerkämpfer, Späher / Reiter | 500 | 50 s | 3 |
+| Prätorianer / Kriegerinnen | 600 | 60 s | 2 |
+| Priester / Druiden | 600 | 60 s | 3 |
 
-**Arena:** Das Training kostet 500 Gold und 100 Nahrung, dauert 60 s und hebt **alle Eure Militäreinheiten um 1 Stufe**, den Helden eingeschlossen, bis Stufe 20. Es kann beliebig oft wiederholt werden, jeweils eines nach dem anderen.
+**Arena:** Das Training kostet 200 Gold und 100 Nahrung, dauert 30 s und hebt **alle Eure Militäreinheiten um 1 Stufe**, den Helden eingeschlossen, bis Stufe 20. Es kann beliebig oft wiederholt werden, jeweils eines nach dem anderen.
+
+Die Arena hat außerdem drei Verbesserungen für die **Stufe der Rekruten**, die der Reihe nach erforscht werden. Neue Truppen (automatische Produktion und Geschenke der Göttin) erscheinen mit dieser Stufe; bereits vorhandene ändern sich nicht.
+
+| Stufe der Rekruten | Gold | Nahrung | Dauer |
+|---|---|---|---|
+| 4 | 250 | 100 | 60 s |
+| 8 | 500 | 150 | 60 s |
+| 12 | 1000 | 250 | 60 s |
 
 ### Segen der Göttin {#mj-blessings}
 Nach jeder überstandenen Welle bietet Euch die Göttin **3 zufällige Geschenke** an, von denen Ihr eines wählt:
@@ -625,7 +634,6 @@ Nach jeder überstandenen Welle bietet Euch die Göttin **3 zufällige Geschenke
 - Truppen: Infanterie, Bogenschützen und ab Woche 2 Elite-Einheiten der Kaserne; Priester oder Druiden aus dem Tempel; Wachen aus der Arena. Sie werden nur angeboten, wenn Ihr das Gebäude besitzt, aus dem sie kommen.
 - Heilung.
 - 2 Stufen für Eure Krieger.
-- +20 Bevölkerung.
 - 10 % Rabatt auf Bauten (einmalig).
 - Die nächste Welle um einen Tag verzögern.
 - Taverne, Tempel oder Arena freischalten.
@@ -633,18 +641,24 @@ Nach jeder überstandenen Welle bietet Euch die Göttin **3 zufällige Geschenke
 - **Heldenboni**, jeder nur einmal: „Gesegnete Klinge“ (+10 Angriff), „Göttlicher Schild“ (+10 Verteidigung) und „Kraft der Götter“ (+200 maximale Gesundheit). Sie gehen bei einem Kartenwechsel verloren.
 
 ### Wellen {#mj-waves}
-Jeden Tag (1 Minute) kommt eine Welle von einem der Eintrittspunkte der Karte und marschiert auf Euren Townhall. Die erste kommt nach 30 s. Der Kalender zählt Tage, Wochen und Monate („Monat 1, Woche 2, Tag 3“).
+Jeden Tag (45 s) kommt eine Welle von einem der Eintrittspunkte der Karte und marschiert auf Euren Townhall. Die erste kommt nach 15 s. Der Kalender zählt Tage, Wochen und Monate („Monat 1, Woche 2, Tag 3“); jeder Monat hat 4 Wochen.
 
-**Jede Woche greift ein anderes Volk an**, zufällig gewählt und nie zwei Wochen hintereinander dasselbe. Die Wellen wachsen jeden Tag und bekommen mit den Wochen neue Truppen. Am **Tag 7** (2 Minuten lang) kommt sein Anführer mit Eskorte:
+**Jede Woche greift ein anderes Volk an**, zufällig gewählt und nie zwei Wochen hintereinander dasselbe. Die Truppen wechseln je nach Tag, und die Wellen wachsen jede Woche und bekommen neue Truppen. Am **Tag 7** (1 Minute lang) kommt sein Anführer mit Eskorte:
 
 | Volk | Truppen | Anführer (Tag 7) |
 |---|---|---|
-| Teutonen | Teutonische Schwertkämpfer und Bogenschützen, teutonische Reiter und Wölfe | Teutonische Wölfe (3, +1 alle 2 Wochen) |
-| Römer | Hastatus, Bogenschütze, Gladiator, Speerkämpfer, Späher, Prätorianer | Kriegselefant (+1 jede Woche) |
-| Gallier | Schwertkämpfer, Bogenschütze, Axtkämpfer, Speerkämpfer, Reiter, Kriegerin | Wikingerfürst (+1 alle 2 Wochen) |
-| Iberer | Milizsoldat, Bogenschütze, Verteidiger, Schleuderer, Kavallerie | Bergsteiger (4, +1 alle 2 Wochen) |
+| Teutonen | Teutonische Schwertkämpfer und Bogenschützen, teutonische Reiter und Wölfe | Teutonische Wölfe (3, +1 jeden Monat, höchstens 6) |
+| Römer | Hastatus, Bogenschütze, Gladiator, Speerkämpfer, Späher, Prätorianer; ab Monat 3 Befreiter | Kriegselefant (1, +1 jeden Monat, höchstens 4) |
+| Gallier | Schwertkämpfer, Bogenschütze, Axtkämpfer, Speerkämpfer, Reiter, Kriegerin | Wikingerfürst (1, +1 jeden Monat, höchstens 4) |
+| Iberer | Milizsoldat, Bogenschütze, Verteidiger, Schleuderer, Kavallerie; ab Monat 3 Elitewache und Bergsteiger | Bergsteiger (4, +1 jeden Monat, höchstens 8) |
 
-Die Angreifer haben in der ersten Woche Stufe 1 und gewinnen 3 Stufen pro vollendeter Woche. Anführer haben zusätzliche Stufen.
+Ab **Monat 3** bringt jede Welle zusätzlich eine Verstärkungsgruppe mit: 3 Einheiten in Monat 3 und 4 in Monat 4. In **Monat 4** kommen zur Eskorte des Anführers weitere 4 Bogenschützen hinzu.
+
+Die Angreifer beginnen mit Stufe 1 und gewinnen alle 7 Wellen 2 Stufen; die Welle von Tag 7 hat den Anstieg bereits. Anführer haben zusätzliche Stufen: +8 der Kriegselefant und der Wikingerfürst, +6 die Wölfe und die Bergsteiger. Kein Angreifer, auch kein Anführer, überschreitet die Höchststufe des Monats:
+
+| Monat | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Höchststufe | 7 | 18 | 30 | 42 |
 
 ### Spielbereich {#mj-area}
 Wie auf der Karte *Defenders* **sterben Eure Einheiten, wenn sie den Steinring verlassen**.
@@ -707,6 +721,39 @@ Wie auf der Karte *Defenders* **sterben Eure Einheiten, wenn sie den Steinring v
 </div>
 
 <div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Winter" loading="lazy"></div>
+
+### .VS-Skriptfunktionen {#rm-scripts}
+
+`.VS`-Skripte können Tageszeit, Dunkelheit, Regen, Schnee und Wind steuern.
+
+| Funktion | Beschreibung |
+|---|---|
+| `void SetDayNight(int on)` | Schaltet den Tag-Nacht-Zyklus ein (1) oder aus (0) |
+| `int GetDayNight()` | 1, wenn der Zyklus eingeschaltet ist |
+| `void SetDayTime(int stunde, int minute)` | Springt zu dieser Uhrzeit |
+| `int GetDayTime()` | Minuten seit Mitternacht (0 bis 1439); -1 ohne Zyklus |
+| `void SetDaySpeed(int prozent)` | Geschwindigkeit der Uhr: 0 angehalten, 100 normal, 1000 Maximum |
+| `void SetDayLength(int minuten)` | Dauer eines ganzen Tages in Minuten: 1 bis 240; 0 = die normale Dauer (24) |
+| `int IsNight()` | 1, wenn es Nacht ist |
+| `void SetNight(int stufe)` | Feste Nacht bei ausgeschaltetem Zyklus: 0 Tag, 100 tiefe Nacht |
+| `int GetNight()` | Aktuell angezeigte Nachtstufe (0 bis 100) |
+| `void SetBlackout(int prozent)` | Zusätzliche Dunkelheit, für Abblenden ins Schwarze: 0 keine, 100 schwarz |
+| `void SetWeather(int typ, int intensitaet)` | Typ: 0 klar, 1 Regen, 2 Schnee; -1 gibt die Kontrolle an das automatische Wetter zurück. Intensität: 0 bis 100 (Regen über 70 = Gewitter) |
+| `int GetWeather()` | Aktueller Wettertyp (0, 1 oder 2) |
+| `int GetWeatherIntensity()` | Aktuelle Intensität (0 bis 100) |
+| `void SetWeatherAuto(int on)` | Schaltet das automatische Wetter ein (1) oder aus (0) |
+| `void Lightning()` | Löst einen Blitz aus; nur sichtbar, wenn es regnet |
+| `void SetWind(int wind)` | Neigung von Regen und Schnee: -100 (links) bis 100 (rechts). Außerhalb dieses Bereichs: automatischer Wind |
+
+Beispiel, feste Nacht mit Gewitter und starkem Wind:
+
+```c
+SetDayNight(1);
+SetDaySpeed(0);
+SetDayTime(0, 0);
+SetWeather(1, 90);
+SetWind(-60);
+```
 
 ### Pfeilsalven der Schiffe {#rm-ships}
 - Schiffe feuern Pfeilsalven ab. Rein visuell, beeinflusst den Schaden nicht

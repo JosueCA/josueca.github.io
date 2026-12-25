@@ -560,7 +560,7 @@ Un modo de supervivencia inspirado en *Majesty* y en los *roguelike*. Empiezas s
 Hay una versión para 2 jugadores en red, **Majesty J2**: cada jugador tiene su Townhall, su diosa y sus unidades, y los dos se defienden de las mismas oleadas.
 
 ### Objetivo
-- **Victoria:** resistir 52 semanas y vencer al jefe de la última semana con toda su oleada.
+- **Victoria:** resistir 16 semanas y vencer al jefe de la última semana con toda su oleada.
 - **Derrota:** el enemigo toma tu Townhall o muere tu héroe.
 
 Empiezas con 1500 de oro, 100 de comida y tu héroe dentro del Townhall: César con romanos y Larax con galos. El héroe no puede llevar tropas, pero recibe objetos y bendiciones de la diosa.
@@ -574,8 +574,8 @@ Solo se puede construir dentro del **área de construcción**, el círculo marca
 |---|---|---|---|---|
 | Casa | 150 | 30 s | 3 | desde el inicio |
 | Campo | 200 | 15 s | 10 | desde el inicio |
-| Cuartel | 1000 | 45 s | 2 | desde el inicio |
-| Torre | 600 | 30 s | 10 | desde el inicio |
+| Cuartel | 1000 | 30 s | 1 | desde el inicio |
+| Torre | 600 | 30 s | 4 | desde el inicio |
 | Herrería | 500 | 60 s | 1 | desde el inicio |
 | Taberna | 500 | 40 s | 1 | bendición de la diosa |
 | Templo | 800 | 60 s | 1 | bendición de la diosa |
@@ -587,8 +587,8 @@ Solo se puede construir dentro del **área de construcción**, el círculo marca
 
 ### Rentas
 Cada minuto cobras:
-- **Casa:** 30 de oro.
-- **Campo:** 10 de comida.
+- **Casa:** 32 de oro.
+- **Campo:** 20 de comida.
 - **Taberna:** 40 de oro.
 
 ### Producción automática
@@ -596,9 +596,9 @@ Mientras tengas un cuartel (o un templo), cada tipo de unidad aparece sola cada 
 
 | Romano | Galo | Tope | Cada | Requiere |
 |---|---|---|---|---|
-| Legionario | Guerrero | 3 | 15 s | — |
-| Arquero | Arquero | 3 | 15 s | romano: mejora de la herrería |
-| Gladiador | Guerrero con hacha | 2 | 20 s | mejora de la herrería |
+| Legionario | Guerrero | 2 | 15 s | — |
+| Arquero | Arquero | 1 | 15 s | romano: mejora de la herrería |
+| Gladiador | Guerrero con hacha | 1 | 20 s | mejora de la herrería |
 | Princep | Lancero | 1 | 30 s | mejora de la herrería |
 | Equite | Jinete | 1 | 45 s | mejora de la herrería |
 | Pretoriano | Mujer guerrera | 1 | 60 s | mejora de la herrería |
@@ -606,17 +606,26 @@ Mientras tengas un cuartel (o un templo), cada tipo de unidad aparece sola cada 
 
 **Herrería:** cada unidad que lo requiere tiene su mejora, la misma del juego normal. Cuesta 500 de oro y 30 s (arquero romano, gladiador, guerrero con hacha), 1000 de oro y 60 s (princep, lancero, equite, jinete) o 1200 de oro y 60 s (pretoriano, mujer guerrera). La mejora es para siempre.
 
-**Taberna:** cada nivel de mejora sube en 1 el tope de un tipo de unidad, hasta 3 niveles por unidad.
+**Taberna:** cada nivel de mejora sube en 1 el tope de un tipo de unidad, sin pasar de su tope máximo.
 
-| Mejora | Oro | Tiempo |
-|---|---|---|
-| Legionarios / guerreros | 300 | 60 s |
-| Arqueros, gladiadores / guerreros con hacha | 400 | 60 s |
-| Princeps / lanceros, equites / jinetes | 800 | 90 s |
-| Pretorianos / mujeres guerreras | 1000 | 120 s |
-| Sacerdotes / druidas | 1000 | 50 s |
+| Mejora | Oro | Tiempo | Tope máximo |
+|---|---|---|---|
+| Legionarios / guerreros | 150 | 15 s | 4 |
+| Arqueros | 300 | 30 s | 4 |
+| Gladiadores / guerreros con hacha | 300 | 30 s | 3 |
+| Princeps / lanceros, equites / jinetes | 500 | 50 s | 3 |
+| Pretorianos / mujeres guerreras | 600 | 60 s | 2 |
+| Sacerdotes / druidas | 600 | 60 s | 3 |
 
-**Arena:** el entrenamiento cuesta 500 de oro y 100 de comida, tarda 60 s y sube **1 nivel a todas tus unidades militares**, héroe incluido, hasta el nivel 20. Se puede repetir sin límite, de uno en uno.
+**Arena:** el entrenamiento cuesta 200 de oro y 100 de comida, tarda 30 s y sube **1 nivel a todas tus unidades militares**, héroe incluido, hasta el nivel 20. Se puede repetir sin límite, de uno en uno.
+
+La arena tiene también tres mejoras para el **nivel de los reclutas**, que se investigan en orden. Las tropas nuevas (producción automática y regalos de la diosa) salen con ese nivel; las que ya tienes no cambian.
+
+| Nivel de los reclutas | Oro | Comida | Tiempo |
+|---|---|---|---|
+| 4 | 250 | 100 | 60 s |
+| 8 | 500 | 150 | 60 s |
+| 12 | 1000 | 250 | 60 s |
 
 ### Bendiciones de la diosa
 Tras superar cada oleada, la diosa te ofrece **3 regalos al azar** y eliges uno:
@@ -624,7 +633,6 @@ Tras superar cada oleada, la diosa te ofrece **3 regalos al azar** y eliges uno:
 - Tropas: infantería, arqueros y, desde la semana 2, unidades de élite del cuartel; sacerdotes o druidas del templo; guardias de la arena. Solo se ofrecen si tienes el edificio del que salen.
 - Curación.
 - 2 niveles para tus guerreros.
-- +20 de población.
 - 10 % de descuento en las obras (una sola vez).
 - Retrasar un día la siguiente oleada.
 - Desbloquear la taberna, el templo o la arena.
@@ -632,18 +640,24 @@ Tras superar cada oleada, la diosa te ofrece **3 regalos al azar** y eliges uno:
 - **Bonus del héroe**, cada uno una sola vez: «Hoja bendita» (+10 de ataque), «Escudo divino» (+10 de defensa) y «Vigor de los dioses» (+200 de vida máxima). Se pierden si cambias de mapa.
 
 ### Oleadas
-Cada día (1 minuto) llega una oleada desde uno de los puntos de entrada del mapa y marcha contra tu Townhall. La primera llega a los 30 s. El calendario avanza por días, semanas y meses («Mes 1, semana 2, día 3»).
+Cada día (45 s) llega una oleada desde uno de los puntos de entrada del mapa y marcha contra tu Townhall. La primera llega a los 15 s. El calendario avanza por días, semanas y meses («Mes 1, semana 2, día 3»); cada mes tiene 4 semanas.
 
-**Cada semana ataca una raza distinta**, elegida al azar y nunca la misma dos semanas seguidas. Las oleadas crecen cada día y suman tropas nuevas con las semanas. El **día 7** (de 2 minutos) llega su jefe con escolta:
+**Cada semana ataca una raza distinta**, elegida al azar y nunca la misma dos semanas seguidas. Las tropas cambian según el día, y las oleadas crecen cada semana y suman tropas nuevas. El **día 7** (de 1 minuto) llega su jefe con escolta:
 
 | Raza | Tropas | Jefe (día 7) |
 |---|---|---|
-| Teutones | Guerreros y arqueros teutones, jinetes teutones y lobos | Lobos teutones (3, +1 cada 2 semanas) |
-| Romanos | Legionario, Arquero, Gladiador, Princep, Equite, Pretoriano | Elefante de guerra (+1 cada semana) |
-| Galos | Guerrero, Arquero, Guerrero con hacha, Lancero, Jinete, Mujer guerrera | Jefe Normando (+1 cada 2 semanas) |
-| Íberos | Miliciano, Arquero, Defensor, Hondero, Caballería | Montañeses (4, +1 cada 2 semanas) |
+| Teutones | Guerreros y arqueros teutones, jinetes teutones y lobos | Lobos teutones (3, +1 cada mes, máximo 6) |
+| Romanos | Legionario, Arquero, Gladiador, Princep, Equite, Pretoriano; desde el mes 3, Liberati | Elefante de guerra (1, +1 cada mes, máximo 4) |
+| Galos | Guerrero, Arquero, Guerrero con hacha, Lancero, Jinete, Mujer guerrera | Jefe Normando (1, +1 cada mes, máximo 4) |
+| Íberos | Miliciano, Arquero, Defensor, Hondero, Caballería; desde el mes 3, Guardia de élite y Montañés | Montañeses (4, +1 cada mes, máximo 8) |
 
-Los atacantes tienen nivel 1 la primera semana y suben 3 niveles por cada semana completa. Los jefes tienen niveles extra.
+Desde el **mes 3**, cada oleada trae además un grupo de refuerzo: 3 unidades el mes 3 y 4 el mes 4. En el **mes 4**, la escolta del jefe suma otros 4 arqueros.
+
+Los atacantes empiezan con nivel 1 y suben 2 niveles cada 7 oleadas; la del día 7 ya sale con la subida. Los jefes tienen niveles extra: +8 el Elefante de guerra y el Jefe Normando, +6 los lobos y los montañeses. Ningún atacante, jefe incluido, pasa del nivel máximo del mes:
+
+| Mes | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Nivel máximo | 7 | 18 | 30 | 42 |
 
 ### Área de juego
 Como en el mapa *Defensores*, **tus unidades mueren si salen del anillo de piedras**.
@@ -706,6 +720,39 @@ Como en el mapa *Defensores*, **tus unidades mueren si salen del anillo de piedr
 </div>
 
 <div class="lightbox" id="img-winter"><a href="#galeria-winter" class="cerrar">&times;</a><img src="/capturas/amenaza-teuton/remaster/winter.jpg" alt="Invierno" loading="lazy"></div>
+
+### Funciones de scripts .VS
+
+Los scripts `.VS` pueden controlar la hora del día, la oscuridad, la lluvia, la nieve y el viento.
+
+| Función | Descripción |
+|---|---|
+| `void SetDayNight(int on)` | Enciende (1) o apaga (0) el ciclo de día/noche |
+| `int GetDayNight()` | 1 si el ciclo está encendido |
+| `void SetDayTime(int hora, int minuto)` | Salta a esa hora |
+| `int GetDayTime()` | Minutos desde medianoche (0 a 1439); -1 sin ciclo |
+| `void SetDaySpeed(int porcentaje)` | Velocidad del reloj: 0 parado, 100 normal, 1000 máximo |
+| `void SetDayLength(int minutos)` | Duración del día completo: 1 a 240; 0 = la normal (24) |
+| `int IsNight()` | 1 si es de noche |
+| `void SetNight(int nivel)` | Noche fija, con el ciclo apagado: 0 de día, 100 noche cerrada |
+| `int GetNight()` | Nivel de noche que se ve ahora (0 a 100) |
+| `void SetBlackout(int porcentaje)` | Oscuridad extra, para fundidos a negro: 0 nada, 100 negro |
+| `void SetWeather(int tipo, int intensidad)` | Tipo: 0 despejado, 1 lluvia, 2 nieve; -1 devuelve el control al clima automático. Intensidad: 0 a 100 (lluvia superior a 70 = tormenta) |
+| `int GetWeather()` | Tipo de tiempo actual (0, 1 o 2) |
+| `int GetWeatherIntensity()` | Intensidad actual (0 a 100) |
+| `void SetWeatherAuto(int on)` | Enciende (1) o apaga (0) el clima automático |
+| `void Lightning()` | Lanza un relámpago; solo se ve si está lloviendo |
+| `void SetWind(int viento)` | Inclinación de la lluvia y la nieve: -100 (izquierda) a 100 (derecha). Fuera de ese rango, viento automático |
+
+Ejemplo, noche fija con tormenta y viento fuerte:
+
+```c
+SetDayNight(1);
+SetDaySpeed(0);
+SetDayTime(0, 0);
+SetWeather(1, 90);
+SetWind(-60);
+```
 
 ### Ráfaga de flechas de los barcos
 - Los barcos disparan ráfagas de flechas. Solo visual, no afecta al daño
