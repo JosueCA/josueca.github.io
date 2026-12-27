@@ -555,6 +555,10 @@ Ridisegno dei colori dei giocatori per massimizzarne la distinzione visiva ed ev
 
 Una modalità di sopravvivenza ispirata a *Majesty* e ai *roguelike*. Inizi con un solo Townhall al centro della mappa e costruisci la tua città edificio dopo edificio, nell'ordine che preferisci, mentre ogni giorno arriva un'ondata nemica. Dopo ogni ondata superata, la dea ti offre doni per andare avanti.
 
+### Dove si trova? {#mj-where}
+Gli scenari di Majesty sono inclusi nell'ultima versione della MOD.
+L'ultima versione degli scenari è disponibile anche su [Github](https://github.com/JosueCA/La-Amenaza-Teuton#--majesty-j1-mod)
+
 ### Come iniziare {#mj-start}
 «Strategia» → «Configurazione» → «Mappa predefinita» → **Majesty J1**. Si gioca in singolo.
 
@@ -605,6 +609,10 @@ Finché possiedi una caserma (o un tempio), ogni tipo di unità compare da solo 
 | Pretoriano | Guerriera | 1 | 60 s | miglioramento del fabbro |
 | Sacerdote | Druido | 1 | 60 s | tempio |
 
+Alcune truppe della produzione automatica arrivano già equipaggiate:
+- **Tutte le unità della caserma gallica:** +4 attacco massimo, +4 difesa da taglio e +4 difesa perforante.
+- **Esploratori:** +4 difesa da taglio e +4 difesa perforante.
+
 **Fabbro:** ogni unità che lo richiede ha il suo miglioramento, lo stesso del gioco normale. Costa 500 d'oro e 30 s (arciere romano, gladiatore, lanciatore d'ascia), 1000 d'oro e 60 s (principe, lanciere, esploratore, cavaliere) o 1200 d'oro e 60 s (pretoriano, guerriera). Il miglioramento è permanente.
 
 **Taverna:** ogni livello di miglioramento alza di 1 il tetto di un tipo di unità, senza superare il suo tetto massimo.
@@ -631,14 +639,24 @@ L'arena ha anche tre miglioramenti per il **livello delle reclute**, da ricercar
 ### Benedizioni della dea {#mj-blessings}
 Dopo ogni ondata superata, la dea ti offre **3 doni a caso** e ne scegli uno:
 - Oro (200) o cibo (100).
-- Truppe: fanteria, arcieri e, dalla settimana 2, unità d'élite della caserma; sacerdoti o druidi del tempio; guardie dell'arena. Vengono offerte solo se possiedi l'edificio da cui escono.
+- Truppe (vedi tabella). Vengono offerte solo se possiedi l'edificio da cui escono e hai meno di 5 unità di quel tipo.
 - Cure.
-- 2 livelli per i tuoi guerrieri.
+- 1 livello per tutti i tuoi guerrieri.
 - 10 % di sconto sulle costruzioni (una sola volta).
 - Ritardare di un giorno la prossima ondata.
 - Sbloccare la taverna, il tempio o l'arena.
 - **Tesoro dell'eroe:** un oggetto per il tuo eroe (fino a 8).
 - **Bonus dell'eroe**, ognuno una sola volta: «Lama benedetta» (+10 attacco), «Scudo divino» (+10 difesa) e «Vigore degli dei» (+200 salute massima). Si perdono se cambi mappa.
+
+| Truppe in dono | Quantità | Edificio | Da |
+|---|---|---|---|
+| Astati / guerrieri con spadone | 2 | Caserma | settimana 1 |
+| Arcieri | 2 | Caserma | settimana 1 |
+| Principe / lanciere | 1 | Caserma | settimana 4 |
+| Esploratore / cavaliere | 1 | Caserma | settimana 4 |
+| Pretoriano / guerriera | 1 | Caserma | settimana 6 |
+| Sacerdote / druido | 1 | Tempio | settimana 1 |
+| Liberti / guardie scelte | 2 | Arena | settimana 1 |
 
 ### Ondate {#mj-waves}
 Ogni giorno (45 s) arriva un'ondata da uno dei punti d'ingresso della mappa e marcia contro il tuo Townhall. La prima arriva dopo 15 s. Il calendario avanza per giorni, settimane e mesi («Mese 1, settimana 2, giorno 3»); ogni mese ha 4 settimane.
@@ -652,13 +670,16 @@ Ogni giorno (45 s) arriva un'ondata da uno dei punti d'ingresso della mappa e ma
 | Galli | Guerriero con spadone, Arciere, Lanciatore d'ascia, Lanciere, Cavaliere, Guerriera | Lord Vichingo (1, +1 ogni mese, massimo 4) |
 | Iberi | Miliziano, Arciere, Difensore, Fromboliere, Cavalleria; dal mese 3, Guardia scelta e Montanaro | Montanari (4, +1 ogni mese, massimo 8) |
 
-Dal **mese 3**, ogni ondata porta anche un gruppo di rinforzo: 3 unità nel mese 3 e 4 nel mese 4. Nel **mese 4**, la scorta del capo conta altri 4 arcieri.
+Dal **mese 3**, ogni ondata giornaliera porta anche un gruppo di rinforzo da 2 a 4 unità. Cresce anche la scorta del capo, e i rinforzi del mese 4 si sommano a quelli del mese 3:
 
-Gli attaccanti partono dal livello 1 e guadagnano 2 livelli ogni 7 ondate; quella del giorno 7 ha già l'aumento. I capi hanno livelli extra: +8 l'Elefante da guerra e il Lord Vichingo, +6 i lupi e i montanari. Nessun attaccante, capo incluso, supera il livello massimo del mese:
+| Razza | Scorta extra, mese 3 | Si aggiunge nel mese 4 |
+|---|---|---|
+| Teutoni | 3 lupi | 3 lupi e 4 arcieri |
+| Romani | 4 liberti | 8 liberti e 6 arcieri |
+| Galli | 4 cavalieri | 4 cavalieri e 6 arcieri |
+| Iberi | 4 guardie scelte | 4 guardie scelte e 4 arcieri |
 
-| Mese | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Livello massimo | 7 | 18 | 30 | 42 |
+Gli attaccanti partono dal livello 1 e guadagnano 3 livelli ogni 7 ondate; quella del giorno 7 ha già l'aumento. I capi di tutte le razze hanno 10 livelli extra, e altri 5 per ogni mese a partire dal secondo.
 
 ### Area di gioco {#mj-area}
 Come nella mappa *Defenders*, **le tue unità muoiono se escono dall'anello di pietre**.
@@ -796,3 +817,8 @@ SetWind(-60);
 - Corretti gli sprite di morte disegnati sopra altri sprite
 - Corretto il crash passando a una risoluzione non supportata durante la partita
 - Corrette le torri di Majesty piazzate dalla modalità «Auto» dello strumento mura dell'editor
+
+### Patches -1,-2 {#rm-patches}
+- Corretto un raro crash con la notte attivata
+- Ridotto l'effetto di opacità al tramonto
+- Aggiornati gli scenari di Majesty

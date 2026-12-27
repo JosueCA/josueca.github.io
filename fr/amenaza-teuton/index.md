@@ -555,6 +555,10 @@ Refonte des couleurs des joueurs afin de maximiser la distinction visuelle entre
 
 Un mode de survie inspiré de *Majesty* et des *roguelike*. Vous commencez avec un simple Townhall au centre de la carte et bâtissez votre ville bâtiment par bâtiment, dans l'ordre de votre choix, pendant qu'une vague ennemie arrive chaque jour. Après chaque vague repoussée, la déesse vous offre des cadeaux pour continuer.
 
+### Où l'obtenir ? {#mj-where}
+Les scénarios Majesty sont inclus dans la dernière version du MOD.
+La dernière version des scénarios est aussi disponible sur [Github](https://github.com/JosueCA/La-Amenaza-Teuton#--majesty-j1-mod)
+
 ### Pour commencer {#mj-start}
 « Stratégie » → « Configuration » → « Carte prédéfinie » → **Majesty J1**. Le mode se joue en solo.
 
@@ -605,6 +609,10 @@ Tant que vous possédez une caserne (ou un temple), chaque type d'unité appara�
 | Prétorien | Guerrière | 1 | 60 s | amélioration de la forge |
 | Prêtre | Druide | 1 | 60 s | temple |
 
+Certaines troupes de la production automatique arrivent déjà équipées :
+- **Toutes les unités de la caserne gauloise :** +4 en attaque maximale, +4 en défense tranchante et +4 en défense perforante.
+- **Éclaireurs :** +4 en défense tranchante et +4 en défense perforante.
+
 **Forge :** chaque unité qui en a besoin a son amélioration, la même que dans le jeu normal. Elle coûte 500 d'or et 30 s (archer romain, gladiateur, porteur de hache), 1000 d'or et 60 s (vétéran, lancier, éclaireur, cavalier) ou 1200 d'or et 60 s (prétorien, guerrière). L'amélioration est définitive.
 
 **Taverne :** chaque niveau d'amélioration augmente de 1 le plafond d'un type d'unité, sans dépasser son plafond maximum.
@@ -631,14 +639,24 @@ L'arène propose aussi trois améliorations du **niveau des nouvelles troupes**,
 ### Bénédictions de la déesse {#mj-blessings}
 Après chaque vague repoussée, la déesse vous offre **3 cadeaux au hasard** et vous en choisissez un :
 - Or (200) ou nourriture (100).
-- Troupes : infanterie, archers et, à partir de la semaine 2, unités d'élite de la caserne ; prêtres ou druides du temple ; gardes de l'arène. Elles ne sont proposées que si vous possédez le bâtiment d'où elles sortent.
+- Troupes (voir tableau). Elles ne sont proposées que si vous possédez le bâtiment d'où elles sortent et moins de 5 unités de ce type.
 - Soins.
-- 2 niveaux pour vos guerriers.
+- 1 niveau pour tous vos guerriers.
 - 10 % de réduction sur les constructions (une seule fois).
 - Retarder la prochaine vague d'un jour.
 - Débloquer la taverne, le temple ou l'arène.
 - **Trésor du héros :** un objet pour votre héros (jusqu'à 8).
 - **Bonus du héros**, chacun une seule fois : « Lame bénie » (+10 en attaque), « Bouclier divin » (+10 en défense) et « Vigueur des dieux » (+200 de santé maximale). Ils sont perdus si vous changez de carte.
+
+| Troupes offertes | Nombre | Bâtiment | À partir de |
+|---|---|---|---|
+| Recrues / épéistes | 2 | Caserne | semaine 1 |
+| Archers | 2 | Caserne | semaine 1 |
+| Vétéran / lancier | 1 | Caserne | semaine 4 |
+| Éclaireur / cavalier | 1 | Caserne | semaine 4 |
+| Prétorien / guerrière | 1 | Caserne | semaine 6 |
+| Prêtre / druide | 1 | Temple | semaine 1 |
+| Affranchis / gardes d'élite | 2 | Arène | semaine 1 |
 
 ### Vagues {#mj-waves}
 Chaque jour (45 s), une vague arrive par l'un des points d'entrée de la carte et marche sur votre Townhall. La première arrive au bout de 15 s. Le calendrier avance en jours, semaines et mois (« Mois 1, semaine 2, jour 3 ») ; chaque mois compte 4 semaines.
@@ -652,13 +670,16 @@ Chaque jour (45 s), une vague arrive par l'un des points d'entrée de la carte e
 | Gaulois | Épéiste, Archer, Porteur de hache, Lancier, Cavalier, Guerrière | Seigneur viking (1, +1 chaque mois, maximum 4) |
 | Ibères | Milicien, Archer, Défenseur, Frondeur, Cavalerie ; à partir du mois 3, Garde d'élite et Montagnard | Montagnards (4, +1 chaque mois, maximum 8) |
 
-À partir du **mois 3**, chaque vague amène en plus un groupe de renfort : 3 unités le mois 3 et 4 le mois 4. Le **mois 4**, l'escorte du chef compte 4 archers de plus.
+À partir du **mois 3**, chaque vague quotidienne amène en plus un groupe de renfort de 2 à 4 unités. L'escorte du chef grossit aussi, et les renforts du mois 4 s'ajoutent à ceux du mois 3 :
 
-Les assaillants commencent au niveau 1 et gagnent 2 niveaux toutes les 7 vagues ; celle du jour 7 bénéficie déjà de la hausse. Les chefs ont des niveaux supplémentaires : +8 pour l'Éléphant de guerre et le Seigneur viking, +6 pour les loups et les montagnards. Aucun assaillant, chef compris, ne dépasse le niveau maximum du mois :
+| Race | Escorte supplémentaire, mois 3 | S'ajoute au mois 4 |
+|---|---|---|
+| Teutons | 3 loups | 3 loups et 4 archers |
+| Romains | 4 affranchis | 8 affranchis et 6 archers |
+| Gaulois | 4 cavaliers | 4 cavaliers et 6 archers |
+| Ibères | 4 gardes d'élite | 4 gardes d'élite et 4 archers |
 
-| Mois | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Niveau maximum | 7 | 18 | 30 | 42 |
+Les assaillants commencent au niveau 1 et gagnent 3 niveaux toutes les 7 vagues ; celle du jour 7 bénéficie déjà de la hausse. Les chefs de toutes les races ont 10 niveaux supplémentaires, et 5 de plus pour chaque mois à partir du deuxième.
 
 ### Zone de jeu {#mj-area}
 Comme sur la carte *Defenders*, **vos unités meurent si elles sortent de l'anneau de pierres**.
@@ -796,3 +817,8 @@ SetWind(-60);
 - Correction des sprites de mort dessinés par-dessus les autres sprites
 - Correction du crash lors du passage à une résolution non prise en charge en cours de partie
 - Correction des tours Majesty placées par le mode «Auto» de l'outil de murailles de l'éditeur
+
+### Patches -1,-2 {#rm-patches}
+- Correction d'un crash rare avec la nuit activée
+- Réduction de l'effet d'opacité au crépuscule
+- Mise à jour des scénarios Majesty

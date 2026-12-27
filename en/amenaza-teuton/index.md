@@ -555,6 +555,10 @@ Redesigned player colours to maximise the visual distinction between them and av
 
 A survival mode inspired by *Majesty* and *roguelike* games. You start with nothing but a Townhall in the middle of the map and grow your town one building at a time, in any order you like, while an enemy wave arrives every day. After each wave you survive, the goddess offers you gifts to keep going.
 
+### Where to get it {#mj-where}
+The Majesty scenarios are included in the latest version of the MOD.
+The latest version of the scenarios is also available on [Github](https://github.com/JosueCA/La-Amenaza-Teuton#--majesty-j1-mod)
+
 ### How to start {#mj-start}
 "Strategy" → "Settings" → "Predefined map" → **Majesty J1**. It is a single-player mode.
 
@@ -605,6 +609,10 @@ While you own a barracks (or a temple), each unit type appears on its own every 
 | Praetorian | Woman Warrior | 1 | 60 s | blacksmith upgrade |
 | Priest | Druid | 1 | 60 s | temple |
 
+Some automatically produced troops arrive already equipped:
+- **All units from the Gaulish barracks:** +4 maximum attack, +4 slash defence and +4 pierce defence.
+- **Scouts:** +4 slash defence and +4 pierce defence.
+
 **Blacksmith:** each unit that needs it has its own upgrade, the same one as in the normal game. It costs 500 gold and 30 s (Roman archer, gladiator, axeman), 1000 gold and 60 s (principle, spearman, scout, horseman) or 1200 gold and 60 s (praetorian, woman warrior). The upgrade is permanent.
 
 **Tavern:** each upgrade level raises the cap of one unit type by 1, up to its maximum cap.
@@ -631,14 +639,24 @@ The arena also has three upgrades for the **level of recruits**, researched in o
 ### Blessings of the goddess {#mj-blessings}
 After each wave you survive, the goddess offers **3 random gifts** and you choose one:
 - Gold (200) or food (100).
-- Troops: infantry, archers and, from week 2, elite barracks units; priests or druids from the temple; guards from the arena. They are only offered if you own the building they come from.
+- Troops (see table). They are only offered if you own the building they come from and have fewer than 5 units of that type.
 - Healing.
-- 2 levels for your warriors.
+- 1 level for all your warriors.
 - 10 % discount on construction (once).
 - Delay the next wave by one day.
 - Unlock the tavern, temple or arena.
 - **Hero's treasure:** an item for your hero (up to 8).
 - **Hero bonuses**, each one only once: "Blessed blade" (+10 attack), "Divine shield" (+10 defence) and "Vigor of the gods" (+200 maximum health). They are lost if you change map.
+
+| Gift troops | Amount | Building | From |
+|---|---|---|---|
+| Hastati / swordsmen | 2 | Barracks | week 1 |
+| Archers | 2 | Barracks | week 1 |
+| Principle / spearman | 1 | Barracks | week 4 |
+| Scout / horseman | 1 | Barracks | week 4 |
+| Praetorian / woman warrior | 1 | Barracks | week 6 |
+| Priest / druid | 1 | Temple | week 1 |
+| Liberati / elite guards | 2 | Arena | week 1 |
 
 ### Waves {#mj-waves}
 Every day (45 s) a wave arrives from one of the map's entry points and marches on your Townhall. The first one arrives after 15 s. The calendar advances in days, weeks and months ("Month 1, week 2, day 3"); each month has 4 weeks.
@@ -652,13 +670,16 @@ Every day (45 s) a wave arrives from one of the map's entry points and marches o
 | Gauls | Swordsman, Archer, Axeman, Spearman, Horseman, Woman Warrior | Viking Lord (1, +1 every month, maximum 4) |
 | Iberians | Militiaman, Archer, Defender, Slinger, Cavalry; from month 3, Elite Guard and Mountaineer | Mountaineers (4, +1 every month, maximum 8) |
 
-From **month 3**, every wave also brings a group of reinforcements: 3 units in month 3 and 4 in month 4. In **month 4**, the boss's escort gains another 4 archers.
+From **month 3**, every daily wave also brings a group of 2 to 4 reinforcements. The boss's escort grows too, and the month 4 reinforcements are added to those of month 3:
 
-Attackers start at level 1 and gain 2 levels every 7 waves; the day 7 wave already has the increase. Bosses get extra levels: +8 for the War Elephant and the Viking Lord, +6 for the wolves and the mountaineers. No attacker, bosses included, exceeds the maximum level for the month:
+| Race | Extra escort, month 3 | Added in month 4 |
+|---|---|---|
+| Teutons | 3 wolves | 3 wolves and 4 archers |
+| Romans | 4 Liberati | 8 Liberati and 6 archers |
+| Gauls | 4 horsemen | 4 horsemen and 6 archers |
+| Iberians | 4 elite guards | 4 elite guards and 4 archers |
 
-| Month | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Maximum level | 7 | 18 | 30 | 42 |
+Attackers start at level 1 and gain 3 levels every 7 waves; the day 7 wave already has the increase. Bosses of every race get 10 extra levels, plus 5 more for each month from the second onwards.
 
 ### Playable area {#mj-area}
 As in the *Defenders* map, **your units die if they leave the ring of stones**.
@@ -796,3 +817,8 @@ SetWind(-60);
 - Fixed death sprites being drawn over other sprites
 - Fixed the crash when switching to an unsupported resolution in-game
 - Fixed Majesty towers being placed by the «Auto» mode of the editor wall tool
+
+### Patches -1,-2 {#rm-patches}
+- Fixed a rare crash with night enabled
+- Reduced the opacity effect at dusk
+- Updated the Majesty scenarios

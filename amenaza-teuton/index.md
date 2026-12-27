@@ -554,6 +554,10 @@ Rediseño de los colores de los jugadores para maximizar la distinción visual e
 
 Un modo de supervivencia inspirado en *Majesty* y en los *roguelike*. Empiezas solo con un Townhall en el centro del mapa y levantas tu ciudad edificio a edificio, en el orden que quieras, mientras cada día llega una oleada enemiga. Tras cada oleada superada, la diosa te ofrece regalos para seguir adelante.
 
+### ¿Dónde se consigue?
+Los escenarios de Majesty están incluidos en la última versión del MOD.
+La última versión de los escenarios también se puede obtener de [Github](https://github.com/JosueCA/La-Amenaza-Teuton#--majesty-j1-mod)
+
 ### Cómo empezar
 «Estrategia» → «Configuración» → «Mapa predefinido» → **Majesty J1**. Se juega en solitario.
 
@@ -604,6 +608,10 @@ Mientras tengas un cuartel (o un templo), cada tipo de unidad aparece sola cada 
 | Pretoriano | Mujer guerrera | 1 | 60 s | mejora de la herrería |
 | Sacerdote | Druida | 1 | 60 s | templo |
 
+Algunas tropas de la producción automática salen ya equipadas:
+- **Todas las unidades del cuartel galo:** +4 de ataque máximo, +4 de defensa cortante y +4 de defensa perforante.
+- **Equites:** +4 de defensa cortante y +4 de defensa perforante.
+
 **Herrería:** cada unidad que lo requiere tiene su mejora, la misma del juego normal. Cuesta 500 de oro y 30 s (arquero romano, gladiador, guerrero con hacha), 1000 de oro y 60 s (princep, lancero, equite, jinete) o 1200 de oro y 60 s (pretoriano, mujer guerrera). La mejora es para siempre.
 
 **Taberna:** cada nivel de mejora sube en 1 el tope de un tipo de unidad, sin pasar de su tope máximo.
@@ -630,14 +638,24 @@ La arena tiene también tres mejoras para el **nivel de los reclutas**, que se i
 ### Bendiciones de la diosa
 Tras superar cada oleada, la diosa te ofrece **3 regalos al azar** y eliges uno:
 - Oro (200) o comida (100).
-- Tropas: infantería, arqueros y, desde la semana 2, unidades de élite del cuartel; sacerdotes o druidas del templo; guardias de la arena. Solo se ofrecen si tienes el edificio del que salen.
+- Tropas (ver tabla). Solo se ofrecen si tienes el edificio del que salen y menos de 5 unidades de ese tipo.
 - Curación.
-- 2 niveles para tus guerreros.
+- 1 nivel para todos tus guerreros.
 - 10 % de descuento en las obras (una sola vez).
 - Retrasar un día la siguiente oleada.
 - Desbloquear la taberna, el templo o la arena.
 - **Tesoro del héroe:** un objeto para tu héroe (hasta 8).
 - **Bonus del héroe**, cada uno una sola vez: «Hoja bendita» (+10 de ataque), «Escudo divino» (+10 de defensa) y «Vigor de los dioses» (+200 de vida máxima). Se pierden si cambias de mapa.
+
+| Tropas de regalo | Cantidad | Edificio | Desde |
+|---|---|---|---|
+| Legionarios / guerreros | 2 | Cuartel | semana 1 |
+| Arqueros | 2 | Cuartel | semana 1 |
+| Princep / lancero | 1 | Cuartel | semana 4 |
+| Equite / jinete | 1 | Cuartel | semana 4 |
+| Pretoriano / mujer guerrera | 1 | Cuartel | semana 6 |
+| Sacerdote / druida | 1 | Templo | semana 1 |
+| Liberati / guardias de élite | 2 | Arena | semana 1 |
 
 ### Oleadas
 Cada día (45 s) llega una oleada desde uno de los puntos de entrada del mapa y marcha contra tu Townhall. La primera llega a los 15 s. El calendario avanza por días, semanas y meses («Mes 1, semana 2, día 3»); cada mes tiene 4 semanas.
@@ -651,13 +669,16 @@ Cada día (45 s) llega una oleada desde uno de los puntos de entrada del mapa y 
 | Galos | Guerrero, Arquero, Guerrero con hacha, Lancero, Jinete, Mujer guerrera | Jefe Normando (1, +1 cada mes, máximo 4) |
 | Íberos | Miliciano, Arquero, Defensor, Hondero, Caballería; desde el mes 3, Guardia de élite y Montañés | Montañeses (4, +1 cada mes, máximo 8) |
 
-Desde el **mes 3**, cada oleada trae además un grupo de refuerzo: 3 unidades el mes 3 y 4 el mes 4. En el **mes 4**, la escolta del jefe suma otros 4 arqueros.
+Desde el **mes 3**, cada oleada diaria trae además un grupo de refuerzo de 2 a 4 unidades. La escolta del jefe también crece, y los refuerzos del mes 4 se suman a los del mes 3:
 
-Los atacantes empiezan con nivel 1 y suben 2 niveles cada 7 oleadas; la del día 7 ya sale con la subida. Los jefes tienen niveles extra: +8 el Elefante de guerra y el Jefe Normando, +6 los lobos y los montañeses. Ningún atacante, jefe incluido, pasa del nivel máximo del mes:
+| Raza | Escolta extra, mes 3 | Se añade en el mes 4 |
+|---|---|---|
+| Teutones | 3 lobos | 3 lobos y 4 arqueros |
+| Romanos | 4 Liberati | 8 Liberati y 6 arqueros |
+| Galos | 4 jinetes | 4 jinetes y 6 arqueros |
+| Íberos | 4 guardias de élite | 4 guardias de élite y 4 arqueros |
 
-| Mes | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Nivel máximo | 7 | 18 | 30 | 42 |
+Los atacantes empiezan con nivel 1 y suben 3 niveles cada 7 oleadas; la del día 7 ya sale con la subida. Los jefes de todas las razas tienen 10 niveles extra, y 5 más por cada mes a partir del segundo.
 
 ### Área de juego
 Como en el mapa *Defensores*, **tus unidades mueren si salen del anillo de piedras**.
@@ -795,3 +816,8 @@ SetWind(-60);
 - Corregidos sprites de muerte se pintaban encima de otros sprites
 - Corregido el crash al cambiar a una resolución no soportada dentro de la partida
 - Corregidas torres de Majesty colocandose en el modo «Auto» de la herramienta de murallas del editor
+
+### Patches -1,-2
+- Corregido crash raro con la noche activada
+- Reducido efecto de opacidad en el atardecer
+- Actualizar escenarios Majesty

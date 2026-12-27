@@ -555,6 +555,10 @@ Neugestaltung der Spielerfarben, um sie optisch maximal unterscheidbar zu machen
 
 Ein Überlebensmodus nach dem Vorbild von *Majesty* und *Roguelikes*. Ihr beginnt nur mit einem Townhall in der Kartenmitte und baut Eure Stadt Gebäude für Gebäude auf, in beliebiger Reihenfolge, während jeden Tag eine feindliche Welle anrückt. Nach jeder überstandenen Welle bietet Euch die Göttin Geschenke an.
 
+### Wo bekommt man ihn? {#mj-where}
+Die Majesty-Szenarien sind in der neuesten Version des MODs enthalten.
+Die neueste Version der Szenarien ist auch auf [Github](https://github.com/JosueCA/La-Amenaza-Teuton#--majesty-j1-mod) erhältlich.
+
 ### Spielstart {#mj-start}
 „Strategie“ → „Einstellungen“ → „Vordefinierte Karte“ → **Majesty J1**. Der Modus wird allein gespielt.
 
@@ -605,6 +609,10 @@ Solange Ihr eine Kaserne (oder einen Tempel) besitzt, erscheint jeder Einheitent
 | Prätorianer | Kriegerin | 1 | 60 s | Verbesserung der Schmiede |
 | Priester | Druide | 1 | 60 s | Tempel |
 
+Einige Truppen der automatischen Produktion erscheinen bereits ausgerüstet:
+- **Alle Einheiten der gallischen Kaserne:** +4 maximaler Angriff, +4 Hiebverteidigung und +4 Stichverteidigung.
+- **Späher:** +4 Hiebverteidigung und +4 Stichverteidigung.
+
 **Schmiede:** Jede Einheit, die eine braucht, hat ihre eigene Verbesserung, dieselbe wie im normalen Spiel. Sie kostet 500 Gold und 30 s (römischer Bogenschütze, Gladiator, Axtkämpfer), 1000 Gold und 60 s (Speerkämpfer, Späher, Reiter) oder 1200 Gold und 60 s (Prätorianer, Kriegerin). Die Verbesserung bleibt dauerhaft.
 
 **Taverne:** Jede Verbesserungsstufe erhöht die Obergrenze eines Einheitentyps um 1, höchstens bis zu seiner maximalen Obergrenze.
@@ -631,14 +639,24 @@ Die Arena hat außerdem drei Verbesserungen für die **Stufe der Rekruten**, die
 ### Segen der Göttin {#mj-blessings}
 Nach jeder überstandenen Welle bietet Euch die Göttin **3 zufällige Geschenke** an, von denen Ihr eines wählt:
 - Gold (200) oder Nahrung (100).
-- Truppen: Infanterie, Bogenschützen und ab Woche 2 Elite-Einheiten der Kaserne; Priester oder Druiden aus dem Tempel; Wachen aus der Arena. Sie werden nur angeboten, wenn Ihr das Gebäude besitzt, aus dem sie kommen.
+- Truppen (siehe Tabelle). Sie werden nur angeboten, wenn Ihr das Gebäude besitzt, aus dem sie kommen, und weniger als 5 Einheiten dieses Typs habt.
 - Heilung.
-- 2 Stufen für Eure Krieger.
+- 1 Stufe für alle Eure Krieger.
 - 10 % Rabatt auf Bauten (einmalig).
 - Die nächste Welle um einen Tag verzögern.
 - Taverne, Tempel oder Arena freischalten.
 - **Schatz des Helden:** ein Gegenstand für Euren Helden (bis zu 8).
 - **Heldenboni**, jeder nur einmal: „Gesegnete Klinge“ (+10 Angriff), „Göttlicher Schild“ (+10 Verteidigung) und „Kraft der Götter“ (+200 maximale Gesundheit). Sie gehen bei einem Kartenwechsel verloren.
+
+| Geschenkte Truppen | Anzahl | Gebäude | Ab |
+|---|---|---|---|
+| Hastati / Schwertkämpfer | 2 | Kaserne | Woche 1 |
+| Bogenschützen | 2 | Kaserne | Woche 1 |
+| Speerkämpfer | 1 | Kaserne | Woche 4 |
+| Späher / Reiter | 1 | Kaserne | Woche 4 |
+| Prätorianer / Kriegerin | 1 | Kaserne | Woche 6 |
+| Priester / Druide | 1 | Tempel | Woche 1 |
+| Befreite / Elitewachen | 2 | Arena | Woche 1 |
 
 ### Wellen {#mj-waves}
 Jeden Tag (45 s) kommt eine Welle von einem der Eintrittspunkte der Karte und marschiert auf Euren Townhall. Die erste kommt nach 15 s. Der Kalender zählt Tage, Wochen und Monate („Monat 1, Woche 2, Tag 3“); jeder Monat hat 4 Wochen.
@@ -652,13 +670,16 @@ Jeden Tag (45 s) kommt eine Welle von einem der Eintrittspunkte der Karte und ma
 | Gallier | Schwertkämpfer, Bogenschütze, Axtkämpfer, Speerkämpfer, Reiter, Kriegerin | Wikingerfürst (1, +1 jeden Monat, höchstens 4) |
 | Iberer | Milizsoldat, Bogenschütze, Verteidiger, Schleuderer, Kavallerie; ab Monat 3 Elitewache und Bergsteiger | Bergsteiger (4, +1 jeden Monat, höchstens 8) |
 
-Ab **Monat 3** bringt jede Welle zusätzlich eine Verstärkungsgruppe mit: 3 Einheiten in Monat 3 und 4 in Monat 4. In **Monat 4** kommen zur Eskorte des Anführers weitere 4 Bogenschützen hinzu.
+Ab **Monat 3** bringt jede tägliche Welle zusätzlich eine Verstärkungsgruppe von 2 bis 4 Einheiten mit. Auch die Eskorte des Anführers wächst, und die Verstärkungen von Monat 4 kommen zu denen von Monat 3 hinzu:
 
-Die Angreifer beginnen mit Stufe 1 und gewinnen alle 7 Wellen 2 Stufen; die Welle von Tag 7 hat den Anstieg bereits. Anführer haben zusätzliche Stufen: +8 der Kriegselefant und der Wikingerfürst, +6 die Wölfe und die Bergsteiger. Kein Angreifer, auch kein Anführer, überschreitet die Höchststufe des Monats:
+| Volk | Zusätzliche Eskorte, Monat 3 | Kommt in Monat 4 hinzu |
+|---|---|---|
+| Teutonen | 3 Wölfe | 3 Wölfe und 4 Bogenschützen |
+| Römer | 4 Befreite | 8 Befreite und 6 Bogenschützen |
+| Gallier | 4 Reiter | 4 Reiter und 6 Bogenschützen |
+| Iberer | 4 Elitewachen | 4 Elitewachen und 4 Bogenschützen |
 
-| Monat | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Höchststufe | 7 | 18 | 30 | 42 |
+Die Angreifer beginnen mit Stufe 1 und gewinnen alle 7 Wellen 3 Stufen; die Welle von Tag 7 hat den Anstieg bereits. Die Anführer aller Völker haben 10 zusätzliche Stufen und ab dem zweiten Monat für jeden Monat 5 weitere.
 
 ### Spielbereich {#mj-area}
 Wie auf der Karte *Defenders* **sterben Eure Einheiten, wenn sie den Steinring verlassen**.
@@ -796,3 +817,8 @@ SetWind(-60);
 - Fehler behoben, durch den Todes-Sprites über anderen Sprites gezeichnet wurden
 - Absturz beim Wechsel auf eine nicht unterstützte Auflösung während der Partie behoben
 - Fehler behoben, durch den Majesty-Türme im «Auto»-Modus des Mauerwerkzeugs im Editor platziert wurden
+
+### Patches -1,-2 {#rm-patches}
+- Seltenen Absturz bei aktivierter Nacht behoben
+- Deckkrafteffekt in der Abenddämmerung reduziert
+- Majesty-Szenarien aktualisiert
