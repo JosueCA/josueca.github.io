@@ -17,7 +17,7 @@ image: /capturas/AMENAZA_TEUTON.png
     <b>Imperivm 1 - La Amenaza Teutón</b>
 </p>
 
-**Imperivm 1 HD** es un **mod** («La Amenaza Teutón») y un **parche Full HD** para *Imperivm - La Guerra de las Galias* (Celtic Kings / Imperivm 1). Añade nuevas **resoluciones HD** hasta 1920×1080, una **IA mejorada**, cambios en unidades, mapas aleatorios, **soporte multi idioma** (Español, Alemán, Francés, Inglés e Italiano) y soporte para jugar en **Linux/Wine**.
+**Imperivm 1 HD** es un **mod** («La Amenaza Teutón») y un **parche Full HD** para *Imperivm - La Guerra de las Galias* (Celtic Kings / Imperivm 1). Añade nuevas **resoluciones HD** hasta 1920×1080, una **IA mejorada**, cambios en unidades, mapas aleatorios, **soporte multi idioma** (Español, Alemán, Francés, Inglés, Italiano y Checo) y soporte para jugar en **Linux/Wine**.
 
 ## Descargar
 
@@ -182,7 +182,7 @@ directmusic
 **Soporte para resoluciones 1600px-1920px disponible desde la versión "La Amenaza Teuton v0.4.0"**
 
 ## 4. Soporte multilingüe
-- Añadidos idiomas Alemán, Francés, Inglés, e Italiano (además del Español). Configurable desde el fichero 'vxSettings.ini'
+- Añadidos idiomas Alemán, Francés, Inglés, Italiano y Checo (además del Español). Configurable desde el fichero 'vxSettings.ini'
 - Corregido volumen de las voces en inglés
 
 ## 5. Cambios generales
@@ -811,7 +811,7 @@ SetWind(-60);
 - Ciclo de día/noche y efectos de lluvia/nieve controlados por scripts .VS
 
 ### Correcciones
-- Corregida la especialidad 'daño expansivo' de Arqueros y honderos íberos
+- Corregida la especialidad 'daño expansivo' de Arqueros y Honderos íberos
 - Corregida la población por defecto de la interfaz de Escaramuza
 - Corregidos sprites de muerte se pintaban encima de otros sprites
 - Corregido el crash al cambiar a una resolución no soportada dentro de la partida

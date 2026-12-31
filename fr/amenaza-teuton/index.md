@@ -17,7 +17,7 @@ image: /capturas/AMENAZA_TEUTON.png
     <b>Imperivm 1 - La Menace Teutonne</b>
 </p>
 
-**Imperivm 1 HD** est un **mod** («La Amenaza Teutón», La Menace Teutonne) et un **patch Full HD** pour *Imperivm - La Guerra de las Galias* (Celtic Kings / Imperivm 1). Il ajoute de nouvelles **résolutions HD** jusqu'à 1920×1080, une **IA améliorée**, des changements d'unités, des cartes aléatoires, un **support multilingue** (espagnol, allemand, français, anglais et italien) et la prise en charge de **Linux/Wine**.
+**Imperivm 1 HD** est un **mod** («La Amenaza Teutón», La Menace Teutonne) et un **patch Full HD** pour *Imperivm - La Guerra de las Galias* (Celtic Kings / Imperivm 1). Il ajoute de nouvelles **résolutions HD** jusqu'à 1920×1080, une **IA améliorée**, des changements d'unités, des cartes aléatoires, un **support multilingue** (espagnol, allemand, français, anglais, italien et tchèque) et la prise en charge de **Linux/Wine**.
 
 ## Téléchargements {#downloads}
 
@@ -183,7 +183,7 @@ directmusic
 **Prise en charge des résolutions 1600px-1920px disponible à partir de la version "La Amenaza Teuton v0.4.0"**
 
 ## 4. Support multilingue {#sec3}
-- Ajout de l'allemand, du français, de l'anglais et de l'italien (en plus de l'espagnol). Configurable depuis le fichier 'vxSettings.ini'
+- Ajout de l'allemand, du français, de l'anglais, de l'italien et du tchèque (en plus de l'espagnol). Configurable depuis le fichier 'vxSettings.ini'
 - Volume des voix anglaises corrigé
 
 ## 5. Changements généraux {#sec4}
